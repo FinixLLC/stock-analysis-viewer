@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T23:18:46.744377",
-  "overall": "warn",
+  "generated_at": "2026-12-01T00:18:19.711398",
+  "overall": "critical",
   "checks": [
     {
       "name": "Lenovo Mongo (tunnel): localhost:27018 \u2192 LENOVO",
@@ -22,14 +22,14 @@
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "ok",
-      "detail": "Through 2026-11-27. NASDAQ_Yahoo: 4785/4979 active current (96%), 4785/5950 of all; NYSE_Yahoo: 2411/2432 active current (99%), 2411/2731 of all; AMEX_Yahoo: 281/284 active current (99%), 281/317 of all",
+      "status": "critical",
+      "detail": "Through 2026-11-30. NASDAQ_Yahoo: 1900/4955 active current (38%), 1900/5950 of all; NYSE_Yahoo: 2391/2427 active current (99%), 2391/2731 of all; AMEX_Yahoo: 265/284 active current (93%), 265/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-17 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-11-16 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-16 0.0%, 0 symbols with duplicate bars",
+      "status": "critical",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-17 0.0%, 0 symbols with duplicate bars, thin days 2026-11-30 (1900/4761); NYSE_Yahoo: worst NaN day 2026-11-17 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-17 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Today's scheduled cron jobs",
       "status": "ok",
-      "detail": "3/3 due so far, all logged",
+      "detail": "None due yet today",
       "last_success": null
     }
   ]
