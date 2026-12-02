@@ -59,10 +59,10 @@
     "avg_6m": 2.14
   },
   "real_yield_10y": {
-    "latest": 2.79,
-    "latest_date": "2026-11-27",
+    "latest": 2.78,
+    "latest_date": "2026-11-30",
     "avg_3m": 2.77,
-    "avg_6m": 2.79
+    "avg_6m": 2.78
   },
   "mich_inflation_expectations": {
     "latest": 4.7,
@@ -75,8 +75,8 @@
     "chg_3m_pct": -1.46
   },
   "gasoline": {
-    "latest": 3.642,
-    "chg_3m_pct": -10.84
+    "latest": 3.505,
+    "chg_3m_pct": -13.9
   },
   "wages": {
     "latest": 38.0,
@@ -88,18 +88,18 @@
   },
   "cf_nowcast": {
     "mom": {
-      "month": "November 2026",
-      "cpi": -0.0,
-      "core_cpi": 0.21,
-      "pce": 0.14,
-      "core_pce": 0.27
+      "month": "December 2026",
+      "cpi": 0.41,
+      "core_cpi": 0.24,
+      "pce": 0.37,
+      "core_pce": 0.28
     },
     "yoy": {
-      "month": "November 2026",
-      "cpi": 3.79,
-      "core_cpi": 2.87,
-      "pce": 3.78,
-      "core_pce": 3.38
+      "month": "December 2026",
+      "cpi": 3.93,
+      "core_cpi": 2.91,
+      "pce": 3.83,
+      "core_pce": 3.34
     },
     "quarterly_annualized": {
       "quarter": "2026:Q4",
@@ -139,5 +139,5 @@
   "median_cpi_trend_word": "falling",
   "inflation_expectations_trend_word": "falling",
   "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-01T14:45:07.948566+00:00"
+  "generated_at": "2026-12-02T14:45:07.914972+00:00"
 }
