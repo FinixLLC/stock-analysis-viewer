@@ -5,63 +5,58 @@ body { font-family: -apple-system, sans-serif; background: #f6f3ec; color: #201d
 .wrap { max-width: 760px; margin: 0 auto; }
 h1 { font-size: 1.4rem; }
 .regime { display:inline-block; padding: 4px 14px; border-radius: 20px; color: white;
-  background: #3f7a9c; font-size: 0.9rem; font-weight: 600; }
+  background: #6b6455; font-size: 0.9rem; font-weight: 600; }
 pre { white-space: pre-wrap; background: #fff; border: 1px solid #d9d2bd; border-radius: 8px;
   padding: 16px 20px; font-family: ui-monospace, monospace; font-size: 0.88rem; line-height: 1.6; }
 table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 0.85rem; }
 td { padding: 6px 8px; border-bottom: 1px solid #d9d2bd; }
 .meta { color: #6b6455; font-size: 0.82rem; margin-top: 6px; }
 </style></head><body><div class="wrap">
-<h1>Inflation Pulse <span class="regime">MILD DISINFLATIONARY</span> (score -1)</h1>
-<p class="meta">Generated 2026-12-02 14:45:07 UTC</p>
+<h1>Inflation Pulse <span class="regime">NEUTRAL</span> (score +0)</h1>
+<p class="meta">Generated 2026-12-03 14:45:06 UTC</p>
 <pre><think>
-Alright, I need to write a regime note for a long-only equity portfolio focused on rate-sensitive growth stocks. The user has provided specific data and a structure to follow. Let me break down the steps.
+Okay, I need to write a regime note for a long-only equity portfolio focused on rate-sensitive growth stocks. The user has provided specific data and a structure to follow. Let me go through the data step by step.
 
-First, I'll look at the inflation regime. The data shows the regime is "MILD DISINFLATIONARY." That's the label I need to use.
+First, the Inflation Regime is labeled as "NEUTRAL" from the pressure_index.regime. That's straightforward.
 
-Next, I need to fill in the 3M Core CPI. The value is 3.75%. Comparing it to the 6M Core CPI of 2.69%, it's accelerating. So I'll note that as "accelerating."
+Next, the 3M Core CPI is 3.75%, which is higher than the 6M Core CPI of 2.69%. So, it's accelerating. The 6M Core CPI is 2.69%.
 
-For the 6M Core CPI, it's 2.69%, which is straightforward.
+For the Median CPI, the latest value is 3.66% SAAR. The trend is falling, and the level is elevated. I need to make sure to use exactly "elevated" and "falling" as per the instructions.
 
-Median CPI is given as 3.66% SAAR. The level is "elevated," and the trend is "falling," so I'll write that as "elevated, falling."
+Shelter's 3M annualized is 3.9%, which is higher than the 6M of 3.11%, so it's accelerating.
 
-Shelter's 3M annualized is 3.9%, and since it's higher than the 6M of 3.11%, it's accelerating.
+Energy is given as oil falling and gasoline falling. I have to write that exactly as specified.
 
-Energy is specified as "oil flat, gasoline falling," so I'll use that exact phrase.
+Wage pressure is 3.12% YoY. The user wants to classify it as hot, cooling, or moderate. Since it's below 4%, I'll say it's moderate, as wage growth isn't too high.
 
-Wage pressure is 3.12% YoY. The user wants a brief justification, so I'll say it's "moderate" because it's below 4% and shows cooling.
-
-Inflation expectations are falling, as per the data.
+Inflation Expectations are rising, as per the pre-computed trend word.
 
 The Cleveland Fed nowcast for the current month's CPI MoM is 0.41%.
 
-Now, for the paragraph. I need to separate signals into underlying momentum and forward risk.
+Now, structuring the note:
 
-Underlying momentum includes 3M Core CPI (accelerating), Median CPI trend (falling), and Shelter (accelerating). These show mixed signals—some parts are speeding up, others slowing down.
+- Start with the regime and the data points as per the template.
+- Then, in the paragraph, separate the signals into underlying momentum and forward-looking risk.
 
-Forward risk includes oil (flat), gasoline (falling), and inflation expectations (falling). These suggest lower risk of future inflation.
+Underlying momentum includes 3M Core CPI (accelerating), Median CPI trend (falling), and Shelter (accelerating). So, there's a mix here: Core CPI and Shelter are accelerating, but Median CPI is falling. This suggests some inconsistency.
 
-The combination is favorable for growth stocks because lower inflation expectations mean the Fed might pause rate hikes, supporting growth equities. However, I should mention the mixed signals to show some caution.
+Forward-looking risk includes oil and gasoline falling, but inflation expectations are rising. So, while current energy prices are down, future expectations are up, which could be a risk.
 
-I need to ensure the paragraph is concise, around 4-5 sentences, and clearly states the implications for the portfolio.
+For the portfolio implications, since the regime is neutral, it's a mixed environment. Growth stocks might face headwinds if inflation expectations rise, but current momentum is mixed. I should mention that the portfolio is in a neutral environment, with some risks from future inflation expectations despite current trends.
 
-Let me put it all together, making sure to follow the structure and use the exact phrases provided.
+I need to ensure the paragraph clearly states the two groups' directions and their implications without conflating level and trend. Also, avoid using numeric confidence scores and just describe the situation in words.
+
+Putting it all together, the note should reflect that underlying momentum is mixed (some accelerating, some decelerating), while forward-looking risk shows potential future inflation due to rising expectations. This combination is neutral but has elements that could turn unfavorable if inflation expectations lead to actual increases.
 </think>
 
-Inflation Regime: MILD DISINFLATIONARY  
-3M Core CPI (annualized): 3.75% accelerating  
-6M Core CPI (annualized): 2.69%  
-Median CPI (level & trend): 3.66% SAAR — elevated, falling  
-Shelter: 3.9% accelerating  
-Energy (oil/gas 3-month trend): oil flat, gasoline falling  
-Wage pressure (YoY): 3.12% moderate — below</pre>
+Inflation Regime: NE</pre>
 <h2 style="font-size:1rem;margin-top:24px;">Pressure Index components</h2>
-<table><tr><td>oil</td><td>0</td></tr>
+<table><tr><td>oil</td><td>-1</td></tr>
 <tr><td>gasoline</td><td>-1</td></tr>
 <tr><td>shelter</td><td>+1</td></tr>
 <tr><td>core_cpi_3m_vs_6m</td><td>+1</td></tr>
 <tr><td>wage_growth</td><td>0</td></tr>
 <tr><td>philly_fed_prices_paid</td><td>0</td></tr>
 <tr><td>median_cpi_trend</td><td>-1</td></tr>
-<tr><td>inflation_expectations</td><td>-1</td></tr></table>
+<tr><td>inflation_expectations</td><td>+1</td></tr></table>
 </div></body></html>

@@ -47,22 +47,22 @@
     "avg_6m": 2.86
   },
   "breakeven_5y": {
-    "latest": 2.17,
-    "latest_date": "2026-11-30",
-    "avg_3m": 2.15,
-    "avg_6m": 2.15
+    "latest": 2.19,
+    "latest_date": "2026-12-02",
+    "avg_3m": 2.19,
+    "avg_6m": 2.16
   },
   "breakeven_10y": {
-    "latest": 2.15,
-    "latest_date": "2026-11-30",
-    "avg_3m": 2.14,
-    "avg_6m": 2.14
+    "latest": 2.16,
+    "latest_date": "2026-12-02",
+    "avg_3m": 2.16,
+    "avg_6m": 2.15
   },
   "real_yield_10y": {
-    "latest": 2.78,
-    "latest_date": "2026-11-30",
-    "avg_3m": 2.77,
-    "avg_6m": 2.78
+    "latest": 2.88,
+    "latest_date": "2026-12-01",
+    "avg_3m": 2.82,
+    "avg_6m": 2.79
   },
   "mich_inflation_expectations": {
     "latest": 4.7,
@@ -71,8 +71,8 @@
     "avg_6m": 4.48
   },
   "oil": {
-    "latest": 82.24,
-    "chg_3m_pct": -1.46
+    "latest": 86.72,
+    "chg_3m_pct": -5.2
   },
   "gasoline": {
     "latest": 3.505,
@@ -96,16 +96,16 @@
     },
     "yoy": {
       "month": "December 2026",
-      "cpi": 3.93,
+      "cpi": 3.86,
       "core_cpi": 2.91,
-      "pce": 3.83,
+      "pce": 3.79,
       "core_pce": 3.34
     },
     "quarterly_annualized": {
       "quarter": "2026:Q4",
-      "cpi": 4.28,
+      "cpi": 4.11,
       "core_cpi": 3.4,
-      "pce": 3.98,
+      "pce": 3.88,
       "core_pce": 3.54
     }
   },
@@ -120,24 +120,24 @@
   },
   "pressure_index": {
     "signals": {
-      "oil": 0,
+      "oil": -1,
       "gasoline": -1,
       "shelter": 1,
       "core_cpi_3m_vs_6m": 1,
       "wage_growth": 0,
       "philly_fed_prices_paid": 0,
       "median_cpi_trend": -1,
-      "inflation_expectations": -1
+      "inflation_expectations": 1
     },
-    "total": -1,
-    "regime": "MILD DISINFLATIONARY"
+    "total": 0,
+    "regime": "NEUTRAL"
   },
   "energy_trend": {
-    "oil": "flat",
+    "oil": "falling",
     "gasoline": "falling"
   },
   "median_cpi_trend_word": "falling",
-  "inflation_expectations_trend_word": "falling",
+  "inflation_expectations_trend_word": "rising",
   "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-02T14:45:07.914972+00:00"
+  "generated_at": "2026-12-03T14:45:06.882111+00:00"
 }
