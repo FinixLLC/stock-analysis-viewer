@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T23:18:11.897909",
-  "overall": "warn",
+  "generated_at": "2026-12-03T00:18:17.176298",
+  "overall": "critical",
   "checks": [
     {
       "name": "Lenovo Mongo (tunnel): localhost:27018 \u2192 LENOVO",
@@ -16,20 +16,20 @@
     },
     {
       "name": "Price data freshness (Lenovo Mongo)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: 2026-12-01; NYSE_Yahoo: 2026-12-02",
+      "status": "critical",
+      "detail": "Expected at least 2026-12-02. NASDAQ_Yahoo: 2026-12-01; NYSE_Yahoo: 2026-12-02",
       "last_success": null
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "ok",
-      "detail": "Through 2026-12-01. NASDAQ_Yahoo: 4815/4956 active current (97%), 4815/5950 of all; NYSE_Yahoo: 2407/2427 active current (99%), 2407/2731 of all; AMEX_Yahoo: 281/284 active current (99%), 281/317 of all",
+      "status": "critical",
+      "detail": "Through 2026-12-02. NASDAQ_Yahoo: 609/4956 active current (12%), 609/5950 of all; NYSE_Yahoo: 2348/2427 active current (97%), 2348/2731 of all; AMEX_Yahoo: 266/284 active current (94%), 266/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-18 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-11-18 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-18 0.0%, 0 symbols with duplicate bars",
+      "status": "critical",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars, thin days 2026-12-02 (609/4762); NYSE_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Today's scheduled cron jobs",
       "status": "ok",
-      "detail": "3/3 due so far, all logged",
+      "detail": "None due yet today",
       "last_success": null
     }
   ]
