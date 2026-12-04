@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T17:18:19.438496",
-  "overall": "warn",
+  "generated_at": "2026-12-03T18:17:00.966990",
+  "overall": "critical",
   "checks": [
     {
       "name": "Lenovo Mongo (tunnel): localhost:27018 \u2192 LENOVO",
@@ -22,14 +22,14 @@
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "warn",
-      "detail": "Through 2026-12-02. NASDAQ_Yahoo: 3939/4956 active current (79%), 3939/5950 of all; NYSE_Yahoo: 2406/2427 active current (99%), 2406/2731 of all; AMEX_Yahoo: 281/284 active current (99%), 281/317 of all",
+      "status": "critical",
+      "detail": "Could not query: localhost:27018: connection closed (configured timeouts: connectTimeoutMS: 20000.0ms)",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars",
+      "status": "critical",
+      "detail": "Could not query: localhost:27018: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 4.0s, Topology Description: <TopologyDescription id: 6b12229690ad2389402c8219, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27018) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27018: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>",
       "last_success": null
     },
     {
