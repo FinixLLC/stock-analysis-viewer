@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T18:17:00.966990",
-  "overall": "critical",
+  "generated_at": "2026-12-03T19:18:54.569159",
+  "overall": "warn",
   "checks": [
     {
       "name": "Lenovo Mongo (tunnel): localhost:27018 \u2192 LENOVO",
@@ -22,14 +22,14 @@
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "critical",
-      "detail": "Could not query: localhost:27018: connection closed (configured timeouts: connectTimeoutMS: 20000.0ms)",
+      "status": "ok",
+      "detail": "Through 2026-12-02. NASDAQ_Yahoo: 4826/4956 active current (97%), 4826/5950 of all; NYSE_Yahoo: 2406/2427 active current (99%), 2406/2731 of all; AMEX_Yahoo: 281/284 active current (99%), 281/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "critical",
-      "detail": "Could not query: localhost:27018: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 4.0s, Topology Description: <TopologyDescription id: 6b12229690ad2389402c8219, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27018) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27018: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>",
+      "status": "ok",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-19 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
