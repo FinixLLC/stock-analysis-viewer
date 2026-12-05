@@ -21,7 +21,11 @@
     "yoy_pct": 3.54
   },
   "cpi_ex_shelter": {
-    "error": "404 Client Error: Not Found for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SA0L2"
+    "latest_date": "2026-10-01",
+    "mom_pct": 0.38,
+    "ann_3m_pct": 6.73,
+    "ann_6m_pct": 3.05,
+    "yoy_pct": 4.38
   },
   "ppi_final_demand": {
     "latest_date": "2026-10-01",
@@ -43,22 +47,22 @@
     "avg_6m": 2.86
   },
   "breakeven_5y": {
-    "latest": 2.15,
-    "latest_date": "2026-12-03",
-    "avg_3m": 2.18,
+    "latest": 2.12,
+    "latest_date": "2026-12-04",
+    "avg_3m": 2.15,
     "avg_6m": 2.17
   },
   "breakeven_10y": {
-    "latest": 2.13,
-    "latest_date": "2026-12-03",
-    "avg_3m": 2.16,
+    "latest": 2.11,
+    "latest_date": "2026-12-04",
+    "avg_3m": 2.13,
     "avg_6m": 2.15
   },
   "real_yield_10y": {
-    "latest": 2.91,
-    "latest_date": "2026-12-02",
-    "avg_3m": 2.86,
-    "avg_6m": 2.81
+    "latest": 2.95,
+    "latest_date": "2026-12-03",
+    "avg_3m": 2.91,
+    "avg_6m": 2.84
   },
   "mich_inflation_expectations": {
     "latest": 4.7,
@@ -85,23 +89,23 @@
   "cf_nowcast": {
     "mom": {
       "month": "December 2026",
-      "cpi": 0.42,
+      "cpi": 0.4,
       "core_cpi": 0.24,
-      "pce": 0.37,
+      "pce": 0.36,
       "core_pce": 0.28
     },
     "yoy": {
       "month": "December 2026",
-      "cpi": 3.87,
+      "cpi": 3.85,
       "core_cpi": 2.91,
-      "pce": 3.8,
+      "pce": 3.79,
       "core_pce": 3.34
     },
     "quarterly_annualized": {
       "quarter": "2026:Q4",
-      "cpi": 4.12,
+      "cpi": 4.09,
       "core_cpi": 3.4,
-      "pce": 3.89,
+      "pce": 3.87,
       "core_pce": 3.54
     }
   },
@@ -123,9 +127,9 @@
       "wage_growth": -1,
       "philly_fed_prices_paid": 0,
       "median_cpi_trend": -1,
-      "inflation_expectations": 1
+      "inflation_expectations": -1
     },
-    "total": -1,
+    "total": -3,
     "regime": "MILD DISINFLATIONARY"
   },
   "energy_trend": {
@@ -133,7 +137,7 @@
     "gasoline": "falling"
   },
   "median_cpi_trend_word": "falling",
-  "inflation_expectations_trend_word": "rising",
+  "inflation_expectations_trend_word": "falling",
   "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-04T14:45:06.657516+00:00"
+  "generated_at": "2026-12-05T14:45:06.344068+00:00"
 }
