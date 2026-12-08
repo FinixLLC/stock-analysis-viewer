@@ -47,22 +47,22 @@
     "avg_6m": 2.86
   },
   "breakeven_5y": {
-    "latest": 2.12,
-    "latest_date": "2026-12-04",
-    "avg_3m": 2.15,
-    "avg_6m": 2.17
+    "latest": 2.11,
+    "latest_date": "2026-12-07",
+    "avg_3m": 2.13,
+    "avg_6m": 2.16
   },
   "breakeven_10y": {
-    "latest": 2.11,
-    "latest_date": "2026-12-04",
-    "avg_3m": 2.13,
-    "avg_6m": 2.15
+    "latest": 2.12,
+    "latest_date": "2026-12-07",
+    "avg_3m": 2.12,
+    "avg_6m": 2.14
   },
   "real_yield_10y": {
-    "latest": 2.95,
-    "latest_date": "2026-12-03",
-    "avg_3m": 2.91,
-    "avg_6m": 2.84
+    "latest": 2.9,
+    "latest_date": "2026-12-04",
+    "avg_3m": 2.92,
+    "avg_6m": 2.87
   },
   "mich_inflation_expectations": {
     "latest": 4.7,
@@ -89,23 +89,23 @@
   "cf_nowcast": {
     "mom": {
       "month": "December 2026",
-      "cpi": 0.4,
+      "cpi": 0.38,
       "core_cpi": 0.24,
-      "pce": 0.36,
+      "pce": 0.35,
       "core_pce": 0.28
     },
     "yoy": {
       "month": "December 2026",
-      "cpi": 3.85,
+      "cpi": 3.83,
       "core_cpi": 2.91,
-      "pce": 3.79,
+      "pce": 3.77,
       "core_pce": 3.34
     },
     "quarterly_annualized": {
       "quarter": "2026:Q4",
-      "cpi": 4.09,
+      "cpi": 4.06,
       "core_cpi": 3.4,
-      "pce": 3.87,
+      "pce": 3.86,
       "core_pce": 3.54
     }
   },
@@ -139,5 +139,5 @@
   "median_cpi_trend_word": "falling",
   "inflation_expectations_trend_word": "falling",
   "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-07T14:45:06.865522+00:00"
+  "generated_at": "2026-12-08T14:45:12.794077+00:00"
 }
