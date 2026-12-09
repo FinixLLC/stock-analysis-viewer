@@ -1,0 +1,24 @@
+# Top 20 Chart Patterns - Last 20 Days
+# Market: NASDAQ_Yahoo | End Date: 2026-12-07
+# Format: Rank,Symbol,Date,Pattern,Price,VolumeRatio,Score,Details
+#
+1,IBBQ,2026-12-07,DarvasBox,38.02,1.61x,44.1,Box:[33.47-37.01] Ht:9.6% Vol:1.61x Boxes:9 Stop:33.47
+2,BBH,2026-12-03,DarvasBox,266.95,2.64x,54.4,Box:[239.29-263.74] Ht:9.3% Vol:2.64x Boxes:9 Stop:239.29
+3,NFXS,2026-11-17,DarvasBox,25.12,11.16x,68.0,Box:[22.25-24.37] Ht:8.7% Vol:11.16x Boxes:3 Stop:22.25
+4,SGHT,2026-12-04,DarvasBox,12.88,3.38x,61.8,Box:[9.97-11.60] Ht:14.0% Vol:3.38x Boxes:2 Stop:9.97
+5,PLUS,2026-12-03,DarvasBox,103.56,1.83x,46.3,Box:[91.16-99.64] Ht:8.5% Vol:1.83x Boxes:5 Stop:91.16
+6,NFXS,2026-11-17,CupHandle,25.12,12.84x,70.0,Depth:23.7% Handle:8.3% Vol:12.84x Target:30.77
+7,SAIC,2026-12-03,DarvasBox,169.18,4.11x,69.1,Box:[140.96-155.11] Ht:9.1% Vol:4.11x Boxes:2 Stop:140.96
+8,INTA,2026-12-04,CupHandle,47.69,1.39x,43.9,Depth:21.8% Handle:8.5% Vol:1.39x Target:57.27
+9,WMG,2026-11-18,CupHandle,32.76,2.57x,45.7,Depth:26.5% Handle:8.0% Vol:2.57x Target:41.61
+10,BRKL,2026-12-02,CupHandle,30.72,2.67x,56.7,Depth:23.7% Handle:0.0% Vol:2.67x Target:37.91
+11,CBLL,2026-11-23,DarvasBox,29.29,1.97x,37.7,Box:[24.87-28.89] Ht:13.9% Vol:1.97x Boxes:3 Stop:24.87
+12,GIND,2026-12-07,CupHandle,26.40,1.85x,48.5,Depth:12.8% Handle:5.2% Vol:1.85x Target:29.75
+13,LIND,2026-11-30,CupHandle,40.56,15.57x,75.0,Depth:29.5% Handle:12.3% Vol:15.57x Target:50.75
+14,SSNC,2026-12-03,CupHandle,76.43,1.88x,48.8,Depth:20.5% Handle:1.4% Vol:1.88x Target:92.27
+15,CCEP,2026-11-20,CupHandle,115.53,1.76x,37.6,Depth:20.1% Handle:6.5% Vol:1.76x Target:138.03
+16,FOX,2026-11-30,CupHandle,59.58,2.12x,46.2,Depth:23.2% Handle:6.2% Vol:2.12x Target:72.90
+17,CME,2026-11-30,CupHandle,317.17,1.81x,43.1,Depth:30.0% Handle:5.7% Vol:1.81x Target:410.81
+18,DORM,2026-11-27,Spoon,137.56,0.26x,22.6,Depth:12.1% Roundness:0.00 Vol:0.26x Days:75
+19,SSNC,2026-11-30,CupHandle,78.39,1.60x,41.0,Depth:21.6% Handle:4.2% Vol:1.60x Target:95.35
+20,IPAR,2026-11-20,CupHandle,137.42,1.36x,33.6,Depth:19.8% Handle:3.7% Vol:1.36x Target:164.20
