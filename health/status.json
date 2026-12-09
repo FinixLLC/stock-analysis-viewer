@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:17:58.057284",
+  "generated_at": "2026-12-08T18:18:13.787647",
   "overall": "critical",
   "checks": [
     {
@@ -17,13 +17,13 @@
     {
       "name": "Price data freshness (Lenovo Mongo)",
       "status": "ok",
-      "detail": "NASDAQ_Yahoo: 2026-12-07; NYSE_Yahoo: 2026-12-08",
+      "detail": "NASDAQ_Yahoo: 2026-12-08; NYSE_Yahoo: 2026-12-08",
       "last_success": null
     },
     {
       "name": "Exchange coverage (share of tickers current)",
       "status": "ok",
-      "detail": "Through 2026-12-07. NASDAQ_Yahoo: 3982/4944 active current (81%), 3982/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 280/284 active current (99%), 280/317 of all",
+      "detail": "Through 2026-12-07. NASDAQ_Yahoo: 4798/4944 active current (97%), 4798/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 280/284 active current (99%), 280/317 of all",
       "last_success": null
     },
     {
