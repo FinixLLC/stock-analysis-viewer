@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:19:19.342251",
+  "generated_at": "2026-12-09T00:18:57.221056",
   "overall": "critical",
   "checks": [
     {
@@ -22,14 +22,14 @@
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "ok",
-      "detail": "Through 2026-12-07. NASDAQ_Yahoo: 4798/4944 active current (97%), 4798/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 280/284 active current (99%), 280/317 of all",
+      "status": "critical",
+      "detail": "Through 2026-12-08. NASDAQ_Yahoo: 1862/4944 active current (38%), 1862/5950 of all; NYSE_Yahoo: 2384/2423 active current (98%), 2384/2731 of all; AMEX_Yahoo: 264/284 active current (93%), 264/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-24 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-11-24 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-24 0.0%, 0 symbols with duplicate bars",
+      "status": "critical",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars, thin days 2026-12-08 (1862/4762); NYSE_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Today's scheduled cron jobs",
       "status": "ok",
-      "detail": "3/3 due so far, all logged",
+      "detail": "None due yet today",
       "last_success": null
     }
   ]
