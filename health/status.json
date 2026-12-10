@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:17:51.817991",
+  "generated_at": "2026-12-09T18:18:04.079584",
   "overall": "critical",
   "checks": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "Exchange coverage (share of tickers current)",
       "status": "ok",
-      "detail": "Through 2026-12-08. NASDAQ_Yahoo: 4147/4945 active current (84%), 4147/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 279/284 active current (98%), 279/317 of all",
+      "detail": "Through 2026-12-08. NASDAQ_Yahoo: 4802/4945 active current (97%), 4802/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 279/284 active current (98%), 279/317 of all",
       "last_success": null
     },
     {
