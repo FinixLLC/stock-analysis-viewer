@@ -1,31 +1,31 @@
 {
   "cpi_headline": {
-    "latest_date": "2026-10-01",
-    "mom_pct": 0.35,
-    "ann_3m_pct": 5.72,
-    "ann_6m_pct": 3.07,
-    "yoy_pct": 4.08
+    "latest_date": "2026-11-01",
+    "mom_pct": -0.08,
+    "ann_3m_pct": 3.72,
+    "ann_6m_pct": 1.94,
+    "yoy_pct": 3.73
   },
   "cpi_core": {
-    "latest_date": "2026-10-01",
-    "mom_pct": 0.3,
-    "ann_3m_pct": 3.75,
-    "ann_6m_pct": 2.69,
-    "yoy_pct": 2.87
+    "latest_date": "2026-11-01",
+    "mom_pct": 0.24,
+    "ann_3m_pct": 3.56,
+    "ann_6m_pct": 2.76,
+    "yoy_pct": 2.93
   },
   "cpi_shelter": {
-    "latest_date": "2026-10-01",
-    "mom_pct": 0.3,
-    "ann_3m_pct": 3.9,
-    "ann_6m_pct": 3.11,
-    "yoy_pct": 3.54
+    "latest_date": "2026-11-01",
+    "mom_pct": 0.41,
+    "ann_3m_pct": 4.5,
+    "ann_6m_pct": 3.29,
+    "yoy_pct": 3.71
   },
   "cpi_ex_shelter": {
-    "latest_date": "2026-10-01",
-    "mom_pct": 0.38,
-    "ann_3m_pct": 6.73,
-    "ann_6m_pct": 3.05,
-    "yoy_pct": 4.38
+    "latest_date": "2026-11-01",
+    "mom_pct": -0.35,
+    "ann_3m_pct": 3.29,
+    "ann_6m_pct": 1.2,
+    "yoy_pct": 3.74
   },
   "ppi_final_demand": {
     "latest_date": "2026-10-01",
@@ -47,22 +47,22 @@
     "avg_6m": 2.86
   },
   "breakeven_5y": {
-    "latest": 2.13,
-    "latest_date": "2026-12-08",
-    "avg_3m": 2.12,
-    "avg_6m": 2.15
-  },
-  "breakeven_10y": {
-    "latest": 2.13,
-    "latest_date": "2026-12-08",
-    "avg_3m": 2.12,
+    "latest": 2.14,
+    "latest_date": "2026-12-09",
+    "avg_3m": 2.13,
     "avg_6m": 2.14
   },
+  "breakeven_10y": {
+    "latest": 2.11,
+    "latest_date": "2026-12-09",
+    "avg_3m": 2.12,
+    "avg_6m": 2.13
+  },
   "real_yield_10y": {
-    "latest": 2.89,
-    "latest_date": "2026-12-07",
-    "avg_3m": 2.91,
-    "avg_6m": 2.88
+    "latest": 2.88,
+    "latest_date": "2026-12-08",
+    "avg_3m": 2.89,
+    "avg_6m": 2.9
   },
   "mich_inflation_expectations": {
     "latest": 4.7,
@@ -71,8 +71,8 @@
     "avg_6m": 4.48
   },
   "oil": {
-    "latest": 86.72,
-    "chg_3m_pct": -5.2
+    "latest": 84.21,
+    "chg_3m_pct": -13.42
   },
   "gasoline": {
     "latest": 3.464,
@@ -139,5 +139,5 @@
   "median_cpi_trend_word": "falling",
   "inflation_expectations_trend_word": "falling",
   "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-09T14:45:11.432141+00:00"
+  "generated_at": "2026-12-10T14:45:13.818634+00:00"
 }
