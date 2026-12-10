@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:18:14.387706",
+  "generated_at": "2026-12-09T17:17:51.817991",
   "overall": "critical",
   "checks": [
     {
@@ -22,14 +22,14 @@
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "critical",
-      "detail": "Through 2026-12-08. NASDAQ_Yahoo: 1862/4944 active current (38%), 1862/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 279/284 active current (98%), 279/317 of all",
+      "status": "ok",
+      "detail": "Through 2026-12-08. NASDAQ_Yahoo: 4147/4945 active current (84%), 4147/5950 of all; NYSE_Yahoo: 2406/2423 active current (99%), 2406/2731 of all; AMEX_Yahoo: 279/284 active current (98%), 279/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "critical",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars, thin days 2026-12-08 (1862/4762); NYSE_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars",
+      "status": "ok",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-11-25 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
