@@ -35,34 +35,34 @@
     "yoy_pct": 6.52
   },
   "median_cpi_saar": {
-    "latest": 3.66,
-    "latest_date": "2026-10-01",
-    "avg_3m": 2.86,
-    "avg_6m": 2.91
+    "latest": 3.49,
+    "latest_date": "2026-11-01",
+    "avg_3m": 3.32,
+    "avg_6m": 2.88
   },
   "sticky_core_cpi_saar": {
-    "latest": 3.06,
-    "latest_date": "2026-10-01",
-    "avg_3m": 2.85,
-    "avg_6m": 2.86
+    "latest": 3.22,
+    "latest_date": "2026-11-01",
+    "avg_3m": 3.02,
+    "avg_6m": 2.88
   },
   "breakeven_5y": {
     "latest": 2.14,
-    "latest_date": "2026-12-09",
-    "avg_3m": 2.13,
-    "avg_6m": 2.14
-  },
-  "breakeven_10y": {
-    "latest": 2.11,
-    "latest_date": "2026-12-09",
-    "avg_3m": 2.12,
+    "latest_date": "2026-12-10",
+    "avg_3m": 2.14,
     "avg_6m": 2.13
   },
+  "breakeven_10y": {
+    "latest": 2.13,
+    "latest_date": "2026-12-10",
+    "avg_3m": 2.12,
+    "avg_6m": 2.12
+  },
   "real_yield_10y": {
-    "latest": 2.88,
-    "latest_date": "2026-12-08",
-    "avg_3m": 2.89,
-    "avg_6m": 2.9
+    "latest": 2.81,
+    "latest_date": "2026-12-09",
+    "avg_3m": 2.86,
+    "avg_6m": 2.89
   },
   "mich_inflation_expectations": {
     "latest": 4.7,
@@ -96,17 +96,17 @@
     },
     "yoy": {
       "month": "December 2026",
-      "cpi": 3.53,
-      "core_cpi": 2.91,
-      "pce": 3.6,
-      "core_pce": 3.34
+      "cpi": 3.47,
+      "core_cpi": 2.93,
+      "pce": 3.56,
+      "core_pce": 3.32
     },
     "quarterly_annualized": {
       "quarter": "2026:Q4",
-      "cpi": 3.66,
-      "core_cpi": 3.4,
-      "pce": 3.63,
-      "core_pce": 3.54
+      "cpi": 3.6,
+      "core_cpi": 3.49,
+      "pce": 3.51,
+      "core_pce": 3.49
     }
   },
   "nyfed_infl_exp_1y": {
@@ -126,18 +126,18 @@
       "core_cpi_3m_vs_6m": 1,
       "wage_growth": -1,
       "philly_fed_prices_paid": 0,
-      "median_cpi_trend": -1,
-      "inflation_expectations": -1
+      "median_cpi_trend": 1,
+      "inflation_expectations": 0
     },
-    "total": -3,
-    "regime": "MILD DISINFLATIONARY"
+    "total": 0,
+    "regime": "NEUTRAL"
   },
   "energy_trend": {
     "oil": "falling",
     "gasoline": "falling"
   },
-  "median_cpi_trend_word": "falling",
-  "inflation_expectations_trend_word": "falling",
+  "median_cpi_trend_word": "rising",
+  "inflation_expectations_trend_word": "flat",
   "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-10T14:45:13.818634+00:00"
+  "generated_at": "2026-12-11T14:47:35.438880+00:00"
 }
