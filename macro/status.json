@@ -1,143 +1,72 @@
 {
   "cpi_headline": {
-    "latest_date": "2026-11-01",
-    "mom_pct": -0.08,
-    "ann_3m_pct": 3.72,
-    "ann_6m_pct": 1.94,
-    "yoy_pct": 3.73
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CPIAUCSL (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "cpi_core": {
-    "latest_date": "2026-11-01",
-    "mom_pct": 0.24,
-    "ann_3m_pct": 3.56,
-    "ann_6m_pct": 2.76,
-    "yoy_pct": 2.93
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CPILFESL (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "cpi_shelter": {
-    "latest_date": "2026-11-01",
-    "mom_pct": 0.41,
-    "ann_3m_pct": 4.5,
-    "ann_6m_pct": 3.29,
-    "yoy_pct": 3.71
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CUSR0000SAH1 (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "cpi_ex_shelter": {
-    "latest_date": "2026-11-01",
-    "mom_pct": -0.35,
-    "ann_3m_pct": 3.29,
-    "ann_6m_pct": 1.2,
-    "yoy_pct": 3.74
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CUSR0000SA0L2 (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "ppi_final_demand": {
-    "latest_date": "2026-10-01",
-    "mom_pct": 0.35,
-    "ann_3m_pct": 9.01,
-    "ann_6m_pct": 5.45,
-    "yoy_pct": 6.52
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=PPIFIS (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "median_cpi_saar": {
-    "latest": 3.49,
-    "latest_date": "2026-11-01",
-    "avg_3m": 3.32,
-    "avg_6m": 2.88
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=MEDCPIM158SFRBCLE (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "sticky_core_cpi_saar": {
-    "latest": 3.22,
-    "latest_date": "2026-11-01",
-    "avg_3m": 3.02,
-    "avg_6m": 2.88
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CORESTICKM159SFRBATL (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "breakeven_5y": {
-    "latest": 2.14,
-    "latest_date": "2026-12-10",
-    "avg_3m": 2.14,
-    "avg_6m": 2.13
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=T5YIE (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "breakeven_10y": {
-    "latest": 2.13,
-    "latest_date": "2026-12-10",
-    "avg_3m": 2.12,
-    "avg_6m": 2.12
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=T10YIE (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "real_yield_10y": {
-    "latest": 2.81,
-    "latest_date": "2026-12-09",
-    "avg_3m": 2.86,
-    "avg_6m": 2.89
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DFII10 (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "mich_inflation_expectations": {
-    "latest": 4.7,
-    "latest_date": "2026-10-01",
-    "avg_3m": 4.43,
-    "avg_6m": 4.48
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=MICH (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "oil": {
-    "latest": 84.21,
-    "chg_3m_pct": -13.42
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=DCOILWTICO (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "gasoline": {
-    "latest": 3.464,
-    "chg_3m_pct": -16.67
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=GASREGW (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "wages": {
-    "latest": 38.1,
-    "yoy_pct": 2.97
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=CES0500000003 (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "philly_fed_prices_paid": {
-    "latest": 6.3,
-    "latest_date": "2026-11-01"
+    "error": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=GACDFSA066MSFRBPHI (Caused by NameResolutionError(\"HTTPSConnection(host='fred.stlouisfed.org', port=443): Failed to resolve 'fred.stlouisfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "cf_nowcast": {
-    "mom": {
-      "month": "December 2026",
-      "cpi": 0.09,
-      "core_cpi": 0.24,
-      "pce": 0.18,
-      "core_pce": 0.28
-    },
-    "yoy": {
-      "month": "December 2026",
-      "cpi": 3.47,
-      "core_cpi": 2.93,
-      "pce": 3.56,
-      "core_pce": 3.32
-    },
-    "quarterly_annualized": {
-      "quarter": "2026:Q4",
-      "cpi": 3.6,
-      "core_cpi": 3.49,
-      "pce": 3.51,
-      "core_pce": 3.49
-    }
+    "error": "HTTPSConnectionPool(host='www.clevelandfed.org', port=443): Max retries exceeded with url: /indicators-and-data/inflation-nowcasting (Caused by NameResolutionError(\"HTTPSConnection(host='www.clevelandfed.org', port=443): Failed to resolve 'www.clevelandfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "nyfed_infl_exp_1y": {
-    "error": "Worksheet named 'Five-year ahead Infl Exp' not found"
+    "error": "HTTPSConnectionPool(host='www.newyorkfed.org', port=443): Max retries exceeded with url: /medialibrary/interactives/sce/sce/downloads/data/frbny-sce-data.xlsx (Caused by NameResolutionError(\"HTTPSConnection(host='www.newyorkfed.org', port=443): Failed to resolve 'www.newyorkfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "nyfed_infl_exp_3y": {
-    "error": "Worksheet named 'Five-year ahead Infl Exp' not found"
+    "error": "HTTPSConnectionPool(host='www.newyorkfed.org', port=443): Max retries exceeded with url: /medialibrary/interactives/sce/sce/downloads/data/frbny-sce-data.xlsx (Caused by NameResolutionError(\"HTTPSConnection(host='www.newyorkfed.org', port=443): Failed to resolve 'www.newyorkfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "nyfed_infl_exp_5y": {
-    "error": "Worksheet named 'Five-year ahead Infl Exp' not found"
+    "error": "HTTPSConnectionPool(host='www.newyorkfed.org', port=443): Max retries exceeded with url: /medialibrary/interactives/sce/sce/downloads/data/frbny-sce-data.xlsx (Caused by NameResolutionError(\"HTTPSConnection(host='www.newyorkfed.org', port=443): Failed to resolve 'www.newyorkfed.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
   },
   "pressure_index": {
-    "signals": {
-      "oil": -1,
-      "gasoline": -1,
-      "shelter": 1,
-      "core_cpi_3m_vs_6m": 1,
-      "wage_growth": -1,
-      "philly_fed_prices_paid": 0,
-      "median_cpi_trend": 1,
-      "inflation_expectations": 0
-    },
+    "signals": {},
     "total": 0,
     "regime": "NEUTRAL"
   },
   "energy_trend": {
-    "oil": "falling",
-    "gasoline": "falling"
+    "oil": "unknown",
+    "gasoline": "unknown"
   },
-  "median_cpi_trend_word": "rising",
-  "inflation_expectations_trend_word": "flat",
-  "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-11T14:47:35.438880+00:00"
+  "median_cpi_trend_word": "unknown",
+  "inflation_expectations_trend_word": "unknown",
+  "median_cpi_level_word": "unknown",
+  "generated_at": "2026-12-12T14:45:02.232563+00:00"
 }
