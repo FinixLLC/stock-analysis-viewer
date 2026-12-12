@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:18:04.574515",
+  "generated_at": "2026-12-11T18:18:08.674209",
   "overall": "critical",
   "checks": [
     {
@@ -23,7 +23,7 @@
     {
       "name": "Exchange coverage (share of tickers current)",
       "status": "ok",
-      "detail": "Through 2026-12-10. NASDAQ_Yahoo: 4051/4944 active current (82%), 4051/5951 of all; NYSE_Yahoo: 2406/2424 active current (99%), 2406/2732 of all; AMEX_Yahoo: 279/284 active current (98%), 279/317 of all",
+      "detail": "Through 2026-12-10. NASDAQ_Yahoo: 4795/4944 active current (97%), 4795/5951 of all; NYSE_Yahoo: 2406/2424 active current (99%), 2406/2732 of all; AMEX_Yahoo: 279/284 active current (98%), 279/317 of all",
       "last_success": null
     },
     {
@@ -46,8 +46,8 @@
     },
     {
       "name": "m1max's own ~/viewer checkout",
-      "status": "ok",
-      "detail": "Up to date with origin/main",
+      "status": "warn",
+      "detail": "1 commit(s) behind origin/main",
       "last_success": null
     },
     {
