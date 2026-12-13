@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T09:00:50.579458",
+  "generated_at": "2026-12-13T09:00:53.050199",
   "summary": {
-    "total_snapshots": 1624,
-    "unique_tickers": 432,
-    "too_recent_to_judge": 128,
-    "judged": 1109,
-    "unparseable_entry_target": 384,
-    "parse_rate_pct": 74.3,
-    "hit_rate_pct": 46.7,
+    "total_snapshots": 1773,
+    "unique_tickers": 442,
+    "too_recent_to_judge": 168,
+    "judged": 1212,
+    "unparseable_entry_target": 390,
+    "parse_rate_pct": 75.7,
+    "hit_rate_pct": 41.6,
     "hit_rate_note": "of calls that moved meaningfully either way (excludes flat, unparseable, too-recent)",
-    "on_track": 414,
-    "off_track": 472,
-    "flat": 223
+    "on_track": 386,
+    "off_track": 541,
+    "flat": 285
   },
   "biggest_misses": [
     {
@@ -20,9 +20,9 @@
       "entry": 2100.0,
       "target": 2400.0,
       "price_then": 2184.75,
-      "price_now": 102.46,
-      "progress_pct": -665.8,
-      "return_pct": -95.3,
+      "price_now": 85.59,
+      "progress_pct": -671.5,
+      "return_pct": -96.1,
       "verdict": "PA",
       "status": "off_track"
     },
@@ -32,9 +32,9 @@
       "entry": 1437.5,
       "target": 2354.39,
       "price_then": 1596.08,
-      "price_now": 102.46,
-      "progress_pct": -145.6,
-      "return_pct": -93.6,
+      "price_now": 85.59,
+      "progress_pct": -147.4,
+      "return_pct": -94.6,
       "verdict": "WATCH",
       "status": "off_track"
     },
@@ -44,9 +44,9 @@
       "entry": 1231.91,
       "target": 2354.39,
       "price_then": 1270.61,
-      "price_now": 102.46,
-      "progress_pct": -100.6,
-      "return_pct": -91.9,
+      "price_now": 85.59,
+      "progress_pct": -102.1,
+      "return_pct": -93.3,
       "verdict": "BUY",
       "status": "off_track"
     },
@@ -56,9 +56,21 @@
       "entry": 1052.0,
       "target": 2354.39,
       "price_then": 1150.89,
-      "price_now": 102.46,
-      "progress_pct": -72.9,
-      "return_pct": -91.1,
+      "price_now": 85.59,
+      "progress_pct": -74.2,
+      "return_pct": -92.6,
+      "verdict": "WATCH",
+      "status": "off_track"
+    },
+    {
+      "ticker": "EUDA",
+      "generated_at": "2026-11-24",
+      "entry": 16.05,
+      "target": 68.0,
+      "price_then": 16.07,
+      "price_now": 2.16,
+      "progress_pct": -26.7,
+      "return_pct": -86.6,
       "verdict": "WATCH",
       "status": "off_track"
     },
@@ -68,9 +80,9 @@
       "entry": 180.0,
       "target": 200.0,
       "price_then": 191.0199,
-      "price_now": 39.25,
-      "progress_pct": -703.8,
-      "return_pct": -79.5,
+      "price_now": 34.99,
+      "progress_pct": -725.0,
+      "return_pct": -81.7,
       "verdict": null,
       "status": "off_track"
     },
@@ -80,9 +92,9 @@
       "entry": 224.0,
       "target": 269.0,
       "price_then": 225.88,
-      "price_now": 54.16,
-      "progress_pct": -377.4,
-      "return_pct": -76.0,
+      "price_now": 52.56,
+      "progress_pct": -381.0,
+      "return_pct": -76.7,
       "verdict": null,
       "status": "off_track"
     },
@@ -92,34 +104,22 @@
       "entry": 117.0,
       "target": 233.67,
       "price_then": 139.5,
-      "price_now": 39.25,
-      "progress_pct": -66.6,
-      "return_pct": -71.9,
+      "price_now": 34.99,
+      "progress_pct": -70.3,
+      "return_pct": -74.9,
       "verdict": null,
       "status": "off_track"
     },
     {
-      "ticker": "UNIT",
-      "generated_at": "2026-06-13",
-      "entry": 10.5,
-      "target": 14.0,
-      "price_then": 12.75,
-      "price_now": 3.91,
-      "progress_pct": -188.3,
-      "return_pct": -69.3,
+      "ticker": "APLD",
+      "generated_at": "2026-06-25",
+      "entry": 38.0,
+      "target": 50.725,
+      "price_then": 41.98,
+      "price_now": 10.66,
+      "progress_pct": -214.8,
+      "return_pct": -74.6,
       "verdict": null,
-      "status": "off_track"
-    },
-    {
-      "ticker": "ICHR",
-      "generated_at": "2026-06-17",
-      "entry": 75.0,
-      "target": 95.0,
-      "price_then": 85.77,
-      "price_now": 27.13,
-      "progress_pct": -239.4,
-      "return_pct": -68.4,
-      "verdict": "PASS",
       "status": "off_track"
     },
     {
@@ -128,9 +128,9 @@
       "entry": 18.0,
       "target": 25.34,
       "price_then": 19.18,
-      "price_now": 6.5,
-      "progress_pct": -156.7,
-      "return_pct": -66.1,
+      "price_now": 5.46,
+      "progress_pct": -170.8,
+      "return_pct": -71.5,
       "verdict": "WATCH",
       "status": "off_track"
     }
@@ -142,34 +142,10 @@
       "entry": 13.0,
       "target": 29.23,
       "price_then": 14.15,
-      "price_now": 29.05,
-      "progress_pct": 98.9,
-      "return_pct": 105.3,
+      "price_now": 23.96,
+      "progress_pct": 67.5,
+      "return_pct": 69.3,
       "verdict": "PASS",
-      "status": "on_track"
-    },
-    {
-      "ticker": "ZS",
-      "generated_at": "2026-08-15",
-      "entry": 181.62,
-      "target": 336.99,
-      "price_then": 183.6,
-      "price_now": 296.94,
-      "progress_pct": 74.2,
-      "return_pct": 61.7,
-      "verdict": null,
-      "status": "on_track"
-    },
-    {
-      "ticker": "QLYS",
-      "generated_at": "2026-09-11",
-      "entry": 142.5,
-      "target": 201.54,
-      "price_then": 151.365,
-      "price_now": 243.81,
-      "progress_pct": 171.6,
-      "return_pct": 61.1,
-      "verdict": null,
       "status": "on_track"
     },
     {
@@ -178,21 +154,9 @@
       "entry": 107.0,
       "target": 207.52,
       "price_then": 113.5,
-      "price_now": 177.92,
-      "progress_pct": 70.6,
-      "return_pct": 56.8,
-      "verdict": null,
-      "status": "on_track"
-    },
-    {
-      "ticker": "ZS",
-      "generated_at": "2026-09-15",
-      "entry": 181.5,
-      "target": 336.99,
-      "price_then": 191.73,
-      "price_now": 296.94,
-      "progress_pct": 74.2,
-      "return_pct": 54.9,
+      "price_now": 179.83,
+      "progress_pct": 72.5,
+      "return_pct": 58.4,
       "verdict": null,
       "status": "on_track"
     },
@@ -202,46 +166,70 @@
       "entry": 110.0,
       "target": 207.52,
       "price_then": 116.7,
-      "price_now": 177.92,
-      "progress_pct": 69.6,
-      "return_pct": 52.5,
+      "price_now": 179.83,
+      "progress_pct": 71.6,
+      "return_pct": 54.1,
       "verdict": null,
       "status": "on_track"
     },
     {
-      "ticker": "BHC",
-      "generated_at": "2026-10-16",
-      "entry": 6.15,
-      "target": 8.0,
-      "price_then": 6.31,
-      "price_now": 9.26,
-      "progress_pct": 168.1,
-      "return_pct": 46.8,
-      "verdict": "WATCH",
-      "status": "on_track"
-    },
-    {
-      "ticker": "ULTA",
-      "generated_at": "2026-06-24",
-      "entry": 444.5,
-      "target": 714.97,
-      "price_then": 459.33,
-      "price_now": 673.89,
-      "progress_pct": 84.8,
-      "return_pct": 46.7,
+      "ticker": "QLYS",
+      "generated_at": "2026-09-11",
+      "entry": 142.5,
+      "target": 201.54,
+      "price_then": 151.365,
+      "price_now": 232.44,
+      "progress_pct": 152.3,
+      "return_pct": 53.6,
       "verdict": null,
       "status": "on_track"
     },
     {
-      "ticker": "ULTA",
+      "ticker": "APP",
+      "generated_at": "2026-08-21",
+      "entry": 284.0,
+      "target": 745.61,
+      "price_then": 304.375,
+      "price_now": 448.53,
+      "progress_pct": 35.6,
+      "return_pct": 47.4,
+      "verdict": null,
+      "status": "on_track"
+    },
+    {
+      "ticker": "ABNB",
+      "generated_at": "2026-06-12",
+      "entry": 120.0,
+      "target": 140.0,
+      "price_then": 130.87,
+      "price_now": 189.61,
+      "progress_pct": 348.1,
+      "return_pct": 44.9,
+      "verdict": null,
+      "status": "on_track"
+    },
+    {
+      "ticker": "PLTR",
       "generated_at": "2026-07-02",
-      "entry": 446.0,
-      "target": 714.97,
-      "price_then": 461.33,
-      "price_now": 673.89,
-      "progress_pct": 84.7,
-      "return_pct": 46.1,
-      "verdict": "BUY",
+      "entry": 119.0,
+      "target": 207.52,
+      "price_then": 125.73,
+      "price_now": 179.83,
+      "progress_pct": 68.7,
+      "return_pct": 43.0,
+      "verdict": null,
+      "status": "on_track"
+    },
+    {
+      "ticker": "APP",
+      "generated_at": "2026-09-24",
+      "entry": 298.0,
+      "target": 745.61,
+      "price_then": 315.16,
+      "price_now": 448.53,
+      "progress_pct": 33.6,
+      "return_pct": 42.3,
+      "verdict": null,
       "status": "on_track"
     },
     {
@@ -250,109 +238,26 @@
       "entry": 214.5,
       "target": 315.98,
       "price_then": 220.5,
-      "price_now": 320.06,
-      "progress_pct": 104.0,
-      "return_pct": 45.2,
+      "price_now": 311.3,
+      "progress_pct": 95.4,
+      "return_pct": 41.2,
+      "verdict": "BUY",
+      "status": "on_track"
+    },
+    {
+      "ticker": "FTNT",
+      "generated_at": "2026-11-10",
+      "entry": 114.5,
+      "target": 197.13,
+      "price_then": 123.01,
+      "price_now": 173.11,
+      "progress_pct": 70.9,
+      "return_pct": 40.7,
       "verdict": "BUY",
       "status": "on_track"
     }
   ],
   "flip_floppers": [
-    {
-      "ticker": "NVDA",
-      "verdict_sequence": [
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY",
-        "WATCH",
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY"
-      ],
-      "dates": [
-        "2026-06-24",
-        "2026-06-25",
-        "2026-07-12",
-        "2026-07-25",
-        "2026-08-21",
-        "2026-09-24",
-        "2026-10-26",
-        "2026-11-02",
-        "2026-11-04",
-        "2026-11-10",
-        "2026-11-13",
-        "2026-11-22",
-        "2026-11-26"
-      ]
-    },
-    {
-      "ticker": "DXCM",
-      "verdict_sequence": [
-        "BUY",
-        "WATCH",
-        "BUY"
-      ],
-      "dates": [
-        "2026-06-10",
-        "2026-06-23",
-        "2026-11-10"
-      ]
-    },
-    {
-      "ticker": "CPRT",
-      "verdict_sequence": [
-        "BUY",
-        "BUY",
-        "BUY",
-        "BUY",
-        "WATCH",
-        "BUY"
-      ],
-      "dates": [
-        "2026-06-12",
-        "2026-06-25",
-        "2026-07-11",
-        "2026-08-21",
-        "2026-09-24",
-        "2026-11-10"
-      ]
-    },
-    {
-      "ticker": "CDNS",
-      "verdict_sequence": [
-        "BUY",
-        "WATCH",
-        "WATCH",
-        "BUY",
-        "WATCH"
-      ],
-      "dates": [
-        "2026-09-11",
-        "2026-09-24",
-        "2026-10-08",
-        "2026-11-10",
-        "2026-11-22"
-      ]
-    },
-    {
-      "ticker": "CCJ",
-      "verdict_sequence": [
-        "WATCH",
-        "PASS",
-        "WATCH"
-      ],
-      "dates": [
-        "2026-09-24",
-        "2026-11-10",
-        "2026-11-22"
-      ]
-    },
     {
       "ticker": "UNH",
       "verdict_sequence": [
@@ -388,7 +293,8 @@
         "WATCH",
         "BUY",
         "BUY",
-        "PASS"
+        "PASS",
+        "WATCH"
       ],
       "dates": [
         "2026-06-10",
@@ -400,7 +306,8 @@
         "2026-11-02",
         "2026-11-06",
         "2026-11-07",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-12"
       ]
     },
     {
@@ -409,13 +316,15 @@
         "WATCH",
         "WATCH",
         "BUY",
-        "WATCH"
+        "WATCH",
+        "BUY"
       ],
       "dates": [
         "2026-08-21",
         "2026-09-24",
         "2026-11-10",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-12"
       ]
     },
     {
@@ -425,6 +334,7 @@
         "BUY",
         "BUY",
         "WATCH",
+        "WATCH",
         "WATCH"
       ],
       "dates": [
@@ -432,7 +342,8 @@
         "2026-07-12",
         "2026-08-21",
         "2026-09-24",
-        "2026-11-10"
+        "2026-11-10",
+        "2026-12-12"
       ]
     },
     {
@@ -442,14 +353,16 @@
         "PASS",
         "WATCH",
         "BUY",
-        "WATCH"
+        "WATCH",
+        "BUY"
       ],
       "dates": [
         "2026-06-18",
         "2026-06-25",
         "2026-08-22",
         "2026-10-26",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-12"
       ]
     },
     {
@@ -459,6 +372,7 @@
         "BUY",
         "WATCH",
         "BUY",
+        "BUY",
         "BUY"
       ],
       "dates": [
@@ -466,7 +380,8 @@
         "2026-07-16",
         "2026-10-07",
         "2026-11-10",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-12"
       ]
     },
     {
@@ -477,6 +392,7 @@
         "WATCH",
         "WATCH",
         "BUY",
+        "BUY",
         "BUY"
       ],
       "dates": [
@@ -485,7 +401,56 @@
         "2026-10-12",
         "2026-10-30",
         "2026-11-02",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "NWPX",
+      "verdict_sequence": [
+        "WATCH",
+        "WATCH",
+        "BUY",
+        "WATCH"
+      ],
+      "dates": [
+        "2026-06-11",
+        "2026-07-25",
+        "2026-11-22",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "verdict_sequence": [
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY",
+        "WATCH",
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY"
+      ],
+      "dates": [
+        "2026-06-24",
+        "2026-06-25",
+        "2026-07-12",
+        "2026-07-25",
+        "2026-08-21",
+        "2026-09-24",
+        "2026-10-26",
+        "2026-11-02",
+        "2026-11-04",
+        "2026-11-10",
+        "2026-11-13",
+        "2026-11-22",
+        "2026-11-26"
       ]
     },
     {
@@ -495,6 +460,7 @@
         "BUY",
         "BUY",
         "WATCH",
+        "BUY",
         "BUY"
       ],
       "dates": [
@@ -502,7 +468,8 @@
         "2026-08-21",
         "2026-08-22",
         "2026-11-06",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-11"
       ]
     },
     {
@@ -554,12 +521,14 @@
       "verdict_sequence": [
         "BUY",
         "WATCH",
+        "BUY",
         "BUY"
       ],
       "dates": [
         "2026-08-14",
         "2026-09-25",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-11"
       ]
     },
     {
@@ -569,6 +538,7 @@
         "BUY",
         "BUY",
         "WATCH",
+        "BUY",
         "BUY"
       ],
       "dates": [
@@ -576,7 +546,8 @@
         "2026-07-25",
         "2026-08-22",
         "2026-09-24",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-11"
       ]
     },
     {
@@ -646,10 +617,30 @@
       ]
     },
     {
+      "ticker": "IAU",
+      "verdict_sequence": [
+        "WATCH",
+        "WATCH",
+        "WATCH",
+        "WATCH",
+        "PASS",
+        "BUY"
+      ],
+      "dates": [
+        "2026-06-24",
+        "2026-07-02",
+        "2026-08-22",
+        "2026-09-24",
+        "2026-11-10",
+        "2026-12-11"
+      ]
+    },
+    {
       "ticker": "GOOG",
       "verdict_sequence": [
         "BUY",
         "WATCH",
+        "BUY",
         "BUY",
         "BUY",
         "BUY",
@@ -667,7 +658,8 @@
         "2026-08-22",
         "2026-11-04",
         "2026-11-10",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-11"
       ]
     },
     {
@@ -698,12 +690,14 @@
       "verdict_sequence": [
         "BUY",
         "WATCH",
+        "BUY",
         "BUY"
       ],
       "dates": [
         "2026-08-21",
         "2026-10-08",
-        "2026-11-22"
+        "2026-11-22",
+        "2026-12-11"
       ]
     },
     {
@@ -713,6 +707,7 @@
         "BUY",
         "WATCH",
         "BUY",
+        "BUY",
         "BUY"
       ],
       "dates": [
@@ -720,7 +715,23 @@
         "2026-08-14",
         "2026-09-30",
         "2026-10-26",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "DXCM",
+      "verdict_sequence": [
+        "BUY",
+        "WATCH",
+        "BUY",
+        "BUY"
+      ],
+      "dates": [
+        "2026-06-10",
+        "2026-06-23",
+        "2026-11-10",
+        "2026-12-11"
       ]
     },
     {
@@ -730,14 +741,37 @@
         "WATCH",
         "BUY",
         "BUY",
-        "BUY"
+        "BUY",
+        "WATCH"
       ],
       "dates": [
         "2026-08-16",
         "2026-09-24",
         "2026-11-03",
         "2026-11-10",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "CPRT",
+      "verdict_sequence": [
+        "BUY",
+        "BUY",
+        "BUY",
+        "BUY",
+        "WATCH",
+        "BUY",
+        "BUY"
+      ],
+      "dates": [
+        "2026-06-12",
+        "2026-06-25",
+        "2026-07-11",
+        "2026-08-21",
+        "2026-09-24",
+        "2026-11-10",
+        "2026-12-11"
       ]
     },
     {
@@ -746,13 +780,49 @@
         "BUY",
         "WATCH",
         "WATCH",
+        "PASS",
         "PASS"
       ],
       "dates": [
         "2026-08-14",
         "2026-09-24",
         "2026-11-10",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "CDNS",
+      "verdict_sequence": [
+        "BUY",
+        "WATCH",
+        "WATCH",
+        "BUY",
+        "WATCH",
+        "BUY"
+      ],
+      "dates": [
+        "2026-09-11",
+        "2026-09-24",
+        "2026-10-08",
+        "2026-11-10",
+        "2026-11-22",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "CCJ",
+      "verdict_sequence": [
+        "WATCH",
+        "PASS",
+        "WATCH",
+        "WATCH"
+      ],
+      "dates": [
+        "2026-09-24",
+        "2026-11-10",
+        "2026-11-22",
+        "2026-12-11"
       ]
     },
     {
@@ -763,6 +833,7 @@
         "WATCH",
         "WATCH",
         "WATCH",
+        "PASS",
         "PASS"
       ],
       "dates": [
@@ -771,7 +842,8 @@
         "2026-06-25",
         "2026-07-02",
         "2026-09-24",
-        "2026-11-10"
+        "2026-11-10",
+        "2026-12-11"
       ]
     },
     {
@@ -779,12 +851,14 @@
       "verdict_sequence": [
         "WATCH",
         "PASS",
-        "WATCH"
+        "WATCH",
+        "PASS"
       ],
       "dates": [
         "2026-10-07",
         "2026-11-10",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
       ]
     },
     {
@@ -815,14 +889,33 @@
         "BUY",
         "WATCH",
         "WATCH",
-        "WATCH"
+        "WATCH",
+        "BUY"
       ],
       "dates": [
         "2026-08-14",
         "2026-10-26",
         "2026-11-04",
         "2026-11-06",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
+      ]
+    },
+    {
+      "ticker": "APLD",
+      "verdict_sequence": [
+        "PASS",
+        "WATCH",
+        "WATCH",
+        "WATCH",
+        "BUY"
+      ],
+      "dates": [
+        "2026-06-23",
+        "2026-09-24",
+        "2026-11-10",
+        "2026-11-20",
+        "2026-12-11"
       ]
     },
     {
@@ -833,6 +926,7 @@
         "BUY",
         "WATCH",
         "BUY",
+        "BUY",
         "BUY"
       ],
       "dates": [
@@ -841,7 +935,8 @@
         "2026-08-22",
         "2026-10-30",
         "2026-11-10",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
       ]
     },
     {
@@ -853,6 +948,7 @@
         "BUY",
         "BUY",
         "WATCH",
+        "BUY",
         "BUY",
         "BUY",
         "BUY",
@@ -870,7 +966,8 @@
         "2026-11-04",
         "2026-11-06",
         "2026-11-10",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
       ]
     },
     {
@@ -881,6 +978,7 @@
         "BUY",
         "WATCH",
         "WAT",
+        "WATCH",
         "WATCH"
       ],
       "dates": [
@@ -889,7 +987,8 @@
         "2026-09-24",
         "2026-11-02",
         "2026-11-10",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
       ]
     },
     {
@@ -912,12 +1011,14 @@
       "verdict_sequence": [
         "BUY",
         "WATCH",
+        "BUY",
         "BUY"
       ],
       "dates": [
         "2026-08-22",
         "2026-09-22",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
       ]
     },
     {
