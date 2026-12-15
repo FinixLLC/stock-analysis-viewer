@@ -1,6 +1,11 @@
 {
   "top50_ml": [
     {
+      "name": "top_50_ml_NYSE_Yahoo_2026_12_11.csv",
+      "path": "top50/top_50_ml_NYSE_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
+    },
+    {
       "name": "top_50_ml_NYSE_Yahoo_2026_12_10.csv",
       "path": "top50/top_50_ml_NYSE_Yahoo_2026_12_10.csv",
       "date": "2026-12-10"
@@ -96,14 +101,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "top_50_ml_NYSE_Yahoo_2026_11_13.csv",
-      "path": "top50/top_50_ml_NYSE_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "top_50_ml_NYSE_Yahoo_2026_11_12.csv",
-      "path": "top50/top_50_ml_NYSE_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "top_50_ml_NASDAQ_Yahoo_2026_12_11.csv",
+      "path": "top50/top_50_ml_NASDAQ_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "top_50_ml_NASDAQ_Yahoo_2026_12_10.csv",
@@ -201,14 +201,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "top_50_ml_NASDAQ_Yahoo_2026_11_13.csv",
-      "path": "top50/top_50_ml_NASDAQ_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "top_50_ml_NASDAQ_Yahoo_2026_11_12.csv",
-      "path": "top50/top_50_ml_NASDAQ_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "top_50_ml_AMEX_Yahoo_2026_12_11.csv",
+      "path": "top50/top_50_ml_AMEX_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "top_50_ml_AMEX_Yahoo_2026_12_10.csv",
@@ -304,20 +299,15 @@
       "name": "top_50_ml_AMEX_Yahoo_2026_11_16.csv",
       "path": "top50/top_50_ml_AMEX_Yahoo_2026_11_16.csv",
       "date": "2026-11-16"
-    },
-    {
-      "name": "top_50_ml_AMEX_Yahoo_2026_11_13.csv",
-      "path": "top50/top_50_ml_AMEX_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "top_50_ml_AMEX_Yahoo_2026_11_12.csv",
-      "path": "top50/top_50_ml_AMEX_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
     }
   ],
   "stock_analysis": [
     {
+      "name": "stock_analysis_NYSE_Yahoo_2026_12_11.csv",
+      "path": "top50/stock_analysis_NYSE_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
+    },
+    {
       "name": "stock_analysis_NYSE_Yahoo_2026_12_10.csv",
       "path": "top50/stock_analysis_NYSE_Yahoo_2026_12_10.csv",
       "date": "2026-12-10"
@@ -413,14 +403,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "stock_analysis_NYSE_Yahoo_2026_11_13.csv",
-      "path": "top50/stock_analysis_NYSE_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "stock_analysis_NYSE_Yahoo_2026_11_12.csv",
-      "path": "top50/stock_analysis_NYSE_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "stock_analysis_NASDAQ_Yahoo_2026_12_11.csv",
+      "path": "top50/stock_analysis_NASDAQ_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "stock_analysis_NASDAQ_Yahoo_2026_12_10.csv",
@@ -518,14 +503,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "stock_analysis_NASDAQ_Yahoo_2026_11_13.csv",
-      "path": "top50/stock_analysis_NASDAQ_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "stock_analysis_NASDAQ_Yahoo_2026_11_12.csv",
-      "path": "top50/stock_analysis_NASDAQ_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "stock_analysis_AMEX_Yahoo_2026_12_11.csv",
+      "path": "top50/stock_analysis_AMEX_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "stock_analysis_AMEX_Yahoo_2026_12_10.csv",
@@ -616,19 +596,14 @@
       "name": "stock_analysis_AMEX_Yahoo_2026_11_16.csv",
       "path": "top50/stock_analysis_AMEX_Yahoo_2026_11_16.csv",
       "date": "2026-11-16"
-    },
-    {
-      "name": "stock_analysis_AMEX_Yahoo_2026_11_13.csv",
-      "path": "top50/stock_analysis_AMEX_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "stock_analysis_AMEX_Yahoo_2026_11_12.csv",
-      "path": "top50/stock_analysis_AMEX_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
     }
   ],
   "top_patterns": [
+    {
+      "name": "Top50_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top50_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
+    },
     {
       "name": "Top50_NYSE_Yahoo_2026_12_10.txt",
       "path": "patterns/Top50_NYSE_Yahoo_2026_12_10.txt",
@@ -725,14 +700,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top50_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top50_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top50_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top50_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top50_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top50_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top50_NASDAQ_Yahoo_2026_12_10.txt",
@@ -830,14 +800,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top50_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top50_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top50_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top50_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top50_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top50_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top50_AMEX_Yahoo_2026_12_10.txt",
@@ -930,14 +895,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top50_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top50_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top50_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top50_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top20_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top20_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top20_NYSE_Yahoo_2026_12_10.txt",
@@ -1035,14 +995,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top20_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top20_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top20_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top20_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top20_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top20_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top20_NASDAQ_Yahoo_2026_12_10.txt",
@@ -1140,14 +1095,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top20_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top20_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top20_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top20_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top20_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top20_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top20_AMEX_Yahoo_2026_12_10.txt",
@@ -1243,19 +1193,14 @@
       "name": "Top20_AMEX_Yahoo_2026_11_16.txt",
       "path": "patterns/Top20_AMEX_Yahoo_2026_11_16.txt",
       "date": "2026-11-16"
-    },
-    {
-      "name": "Top20_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top20_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top20_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top20_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
     }
   ],
   "detection_lists": [
+    {
+      "name": "VCPList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/VCPList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
+    },
     {
       "name": "VCPList_NYSE_Yahoo_2026_12_10.txt",
       "path": "patterns/VCPList_NYSE_Yahoo_2026_12_10.txt",
@@ -1352,14 +1297,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "VCPList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/VCPList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VCPList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/VCPList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "VCPList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/VCPList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "VCPList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -1457,14 +1397,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "VCPList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/VCPList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VCPList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/VCPList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "VCPList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/VCPList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "VCPList_AMEX_Yahoo_2026_12_10.txt",
@@ -1537,16 +1472,6 @@
       "date": "2026-11-17"
     },
     {
-      "name": "VCPList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/VCPList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VCPList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/VCPList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "VBottomList_NASDAQ_Yahoo_2026_11_23.txt",
       "path": "patterns/VBottomList_NASDAQ_Yahoo_2026_11_23.txt",
       "date": "2026-11-23"
@@ -1577,14 +1502,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "VBottomList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/VBottomList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VBottomList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/VBottomList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "SpoonList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/SpoonList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "SpoonList_NYSE_Yahoo_2026_12_10.txt",
@@ -1652,9 +1572,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "SpoonList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/SpoonList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "SpoonList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/SpoonList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "SpoonList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -1732,19 +1652,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "SpoonList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/SpoonList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "SpoonList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/SpoonList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "SpoonList.txt",
       "path": "patterns/SpoonList.txt",
       "date": "2026-03-20"
+    },
+    {
+      "name": "POSList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/POSList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "POSList_NYSE_Yahoo_2026_12_10.txt",
@@ -1842,14 +1757,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "POSList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/POSList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "POSList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/POSList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "POSList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/POSList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "POSList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -1947,14 +1857,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "POSList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/POSList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "POSList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/POSList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "POSList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/POSList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "POSList_AMEX_Yahoo_2026_12_10.txt",
@@ -2052,19 +1957,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "POSList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/POSList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "POSList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/POSList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "POSList.txt",
       "path": "patterns/POSList.txt",
       "date": "2026-03-20"
+    },
+    {
+      "name": "DarvasBoxList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/DarvasBoxList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "DarvasBoxList_NYSE_Yahoo_2026_12_10.txt",
@@ -2162,14 +2062,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "DarvasBoxList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/DarvasBoxList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "DarvasBoxList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/DarvasBoxList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "DarvasBoxList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/DarvasBoxList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "DarvasBoxList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -2267,29 +2162,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "DarvasBoxList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/DarvasBoxList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "DarvasBoxList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/DarvasBoxList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "DarvasBoxList_AMEX_Yahoo_2026_11_16.txt",
       "path": "patterns/DarvasBoxList_AMEX_Yahoo_2026_11_16.txt",
       "date": "2026-11-16"
     },
     {
-      "name": "DarvasBoxList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/DarvasBoxList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "DarvasBoxList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/DarvasBoxList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleList_NYSE_Yahoo_2026_12_10.txt",
@@ -2387,14 +2267,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -2492,14 +2367,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleList_AMEX_Yahoo_2026_12_10.txt",
@@ -2592,19 +2462,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "CupHandleList.txt",
       "path": "patterns/CupHandleList.txt",
       "date": "2026-03-20"
+    },
+    {
+      "name": "CupHandleFormingList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleFormingList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleFormingList_NYSE_Yahoo_2026_12_10.txt",
@@ -2702,14 +2567,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleFormingList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleFormingList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleFormingList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleFormingList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleFormingList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -2807,14 +2667,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleFormingList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleFormingList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleFormingList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleFormingList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleFormingList_AMEX_Yahoo_2026_12_10.txt",
@@ -2912,14 +2767,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleFormingList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleFormingList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleFormingList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleFormingList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "BoundMarketList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/BoundMarketList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "BoundMarketList_NYSE_Yahoo_2026_12_10.txt",
@@ -3017,14 +2867,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "BoundMarketList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/BoundMarketList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "BoundMarketList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/BoundMarketList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "BoundMarketList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/BoundMarketList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "BoundMarketList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -3122,14 +2967,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "BoundMarketList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/BoundMarketList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "BoundMarketList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/BoundMarketList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "BoundMarketList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "BoundMarketList_AMEX_Yahoo_2026_12_10.txt",
@@ -3225,19 +3065,14 @@
       "name": "BoundMarketList_AMEX_Yahoo_2026_11_16.txt",
       "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_11_16.txt",
       "date": "2026-11-16"
-    },
-    {
-      "name": "BoundMarketList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "BoundMarketList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
     }
   ],
   "top50": [
+    {
+      "name": "top_50_ml_NYSE_Yahoo_2026_12_11.csv",
+      "path": "top50/top_50_ml_NYSE_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
+    },
     {
       "name": "top_50_ml_NYSE_Yahoo_2026_12_10.csv",
       "path": "top50/top_50_ml_NYSE_Yahoo_2026_12_10.csv",
@@ -3334,14 +3169,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "top_50_ml_NYSE_Yahoo_2026_11_13.csv",
-      "path": "top50/top_50_ml_NYSE_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "top_50_ml_NYSE_Yahoo_2026_11_12.csv",
-      "path": "top50/top_50_ml_NYSE_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "top_50_ml_NASDAQ_Yahoo_2026_12_11.csv",
+      "path": "top50/top_50_ml_NASDAQ_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "top_50_ml_NASDAQ_Yahoo_2026_12_10.csv",
@@ -3439,14 +3269,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "top_50_ml_NASDAQ_Yahoo_2026_11_13.csv",
-      "path": "top50/top_50_ml_NASDAQ_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "top_50_ml_NASDAQ_Yahoo_2026_11_12.csv",
-      "path": "top50/top_50_ml_NASDAQ_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "top_50_ml_AMEX_Yahoo_2026_12_11.csv",
+      "path": "top50/top_50_ml_AMEX_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "top_50_ml_AMEX_Yahoo_2026_12_10.csv",
@@ -3544,14 +3369,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "top_50_ml_AMEX_Yahoo_2026_11_13.csv",
-      "path": "top50/top_50_ml_AMEX_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "top_50_ml_AMEX_Yahoo_2026_11_12.csv",
-      "path": "top50/top_50_ml_AMEX_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "stock_analysis_NYSE_Yahoo_2026_12_11.csv",
+      "path": "top50/stock_analysis_NYSE_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "stock_analysis_NYSE_Yahoo_2026_12_10.csv",
@@ -3649,14 +3469,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "stock_analysis_NYSE_Yahoo_2026_11_13.csv",
-      "path": "top50/stock_analysis_NYSE_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "stock_analysis_NYSE_Yahoo_2026_11_12.csv",
-      "path": "top50/stock_analysis_NYSE_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "stock_analysis_NASDAQ_Yahoo_2026_12_11.csv",
+      "path": "top50/stock_analysis_NASDAQ_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "stock_analysis_NASDAQ_Yahoo_2026_12_10.csv",
@@ -3754,14 +3569,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "stock_analysis_NASDAQ_Yahoo_2026_11_13.csv",
-      "path": "top50/stock_analysis_NASDAQ_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "stock_analysis_NASDAQ_Yahoo_2026_11_12.csv",
-      "path": "top50/stock_analysis_NASDAQ_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
+      "name": "stock_analysis_AMEX_Yahoo_2026_12_11.csv",
+      "path": "top50/stock_analysis_AMEX_Yahoo_2026_12_11.csv",
+      "date": "2026-12-11"
     },
     {
       "name": "stock_analysis_AMEX_Yahoo_2026_12_10.csv",
@@ -3852,19 +3662,14 @@
       "name": "stock_analysis_AMEX_Yahoo_2026_11_16.csv",
       "path": "top50/stock_analysis_AMEX_Yahoo_2026_11_16.csv",
       "date": "2026-11-16"
-    },
-    {
-      "name": "stock_analysis_AMEX_Yahoo_2026_11_13.csv",
-      "path": "top50/stock_analysis_AMEX_Yahoo_2026_11_13.csv",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "stock_analysis_AMEX_Yahoo_2026_11_12.csv",
-      "path": "top50/stock_analysis_AMEX_Yahoo_2026_11_12.csv",
-      "date": "2026-11-12"
     }
   ],
   "patterns": [
+    {
+      "name": "Top50_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top50_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
+    },
     {
       "name": "Top50_NYSE_Yahoo_2026_12_10.txt",
       "path": "patterns/Top50_NYSE_Yahoo_2026_12_10.txt",
@@ -3961,14 +3766,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top50_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top50_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top50_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top50_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top50_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top50_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top50_NASDAQ_Yahoo_2026_12_10.txt",
@@ -4066,14 +3866,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top50_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top50_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top50_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top50_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top50_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top50_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top50_AMEX_Yahoo_2026_12_10.txt",
@@ -4166,14 +3961,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top50_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top50_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top50_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top50_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top20_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top20_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top20_NYSE_Yahoo_2026_12_10.txt",
@@ -4271,14 +4061,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top20_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top20_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top20_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top20_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top20_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top20_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top20_NASDAQ_Yahoo_2026_12_10.txt",
@@ -4376,14 +4161,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top20_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top20_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top20_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top20_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "Top20_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/Top20_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "Top20_AMEX_Yahoo_2026_12_10.txt",
@@ -4481,14 +4261,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "Top20_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/Top20_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Top20_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/Top20_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "VCPList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/VCPList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "VCPList_NYSE_Yahoo_2026_12_10.txt",
@@ -4586,14 +4361,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "VCPList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/VCPList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VCPList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/VCPList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "VCPList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/VCPList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "VCPList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -4691,14 +4461,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "VCPList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/VCPList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VCPList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/VCPList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "VCPList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/VCPList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "VCPList_AMEX_Yahoo_2026_12_10.txt",
@@ -4771,16 +4536,6 @@
       "date": "2026-11-17"
     },
     {
-      "name": "VCPList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/VCPList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VCPList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/VCPList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "VBottomList_NASDAQ_Yahoo_2026_11_23.txt",
       "path": "patterns/VBottomList_NASDAQ_Yahoo_2026_11_23.txt",
       "date": "2026-11-23"
@@ -4811,14 +4566,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "VBottomList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/VBottomList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "VBottomList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/VBottomList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "SpoonList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/SpoonList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "SpoonList_NYSE_Yahoo_2026_12_10.txt",
@@ -4886,9 +4636,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "SpoonList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/SpoonList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "SpoonList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/SpoonList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "SpoonList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -4966,19 +4716,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "SpoonList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/SpoonList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "SpoonList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/SpoonList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "SpoonList.txt",
       "path": "patterns/SpoonList.txt",
       "date": "2026-03-20"
+    },
+    {
+      "name": "POSList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/POSList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "POSList_NYSE_Yahoo_2026_12_10.txt",
@@ -5076,14 +4821,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "POSList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/POSList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "POSList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/POSList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "POSList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/POSList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "POSList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -5181,14 +4921,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "POSList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/POSList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "POSList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/POSList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "POSList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/POSList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "POSList_AMEX_Yahoo_2026_12_10.txt",
@@ -5286,19 +5021,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "POSList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/POSList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "POSList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/POSList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "POSList.txt",
       "path": "patterns/POSList.txt",
       "date": "2026-03-20"
+    },
+    {
+      "name": "DarvasBoxList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/DarvasBoxList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "DarvasBoxList_NYSE_Yahoo_2026_12_10.txt",
@@ -5396,14 +5126,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "DarvasBoxList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/DarvasBoxList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "DarvasBoxList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/DarvasBoxList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "DarvasBoxList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/DarvasBoxList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "DarvasBoxList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -5501,29 +5226,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "DarvasBoxList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/DarvasBoxList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "DarvasBoxList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/DarvasBoxList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "DarvasBoxList_AMEX_Yahoo_2026_11_16.txt",
       "path": "patterns/DarvasBoxList_AMEX_Yahoo_2026_11_16.txt",
       "date": "2026-11-16"
     },
     {
-      "name": "DarvasBoxList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/DarvasBoxList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "DarvasBoxList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/DarvasBoxList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleList_NYSE_Yahoo_2026_12_10.txt",
@@ -5621,14 +5331,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -5726,14 +5431,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleList_AMEX_Yahoo_2026_12_10.txt",
@@ -5826,19 +5526,14 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
-    },
-    {
       "name": "CupHandleList.txt",
       "path": "patterns/CupHandleList.txt",
       "date": "2026-03-20"
+    },
+    {
+      "name": "CupHandleFormingList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleFormingList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleFormingList_NYSE_Yahoo_2026_12_10.txt",
@@ -5936,14 +5631,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleFormingList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleFormingList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleFormingList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleFormingList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleFormingList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -6041,14 +5731,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleFormingList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleFormingList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleFormingList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "CupHandleFormingList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/CupHandleFormingList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "CupHandleFormingList_AMEX_Yahoo_2026_12_10.txt",
@@ -6146,14 +5831,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "CupHandleFormingList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/CupHandleFormingList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CupHandleFormingList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/CupHandleFormingList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "BoundMarketList_NYSE_Yahoo_2026_12_11.txt",
+      "path": "patterns/BoundMarketList_NYSE_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "BoundMarketList_NYSE_Yahoo_2026_12_10.txt",
@@ -6251,14 +5931,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "BoundMarketList_NYSE_Yahoo_2026_11_13.txt",
-      "path": "patterns/BoundMarketList_NYSE_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "BoundMarketList_NYSE_Yahoo_2026_11_12.txt",
-      "path": "patterns/BoundMarketList_NYSE_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "BoundMarketList_NASDAQ_Yahoo_2026_12_11.txt",
+      "path": "patterns/BoundMarketList_NASDAQ_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "BoundMarketList_NASDAQ_Yahoo_2026_12_10.txt",
@@ -6356,14 +6031,9 @@
       "date": "2026-11-16"
     },
     {
-      "name": "BoundMarketList_NASDAQ_Yahoo_2026_11_13.txt",
-      "path": "patterns/BoundMarketList_NASDAQ_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "BoundMarketList_NASDAQ_Yahoo_2026_11_12.txt",
-      "path": "patterns/BoundMarketList_NASDAQ_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
+      "name": "BoundMarketList_AMEX_Yahoo_2026_12_11.txt",
+      "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_12_11.txt",
+      "date": "2026-12-11"
     },
     {
       "name": "BoundMarketList_AMEX_Yahoo_2026_12_10.txt",
@@ -6459,28 +6129,18 @@
       "name": "BoundMarketList_AMEX_Yahoo_2026_11_16.txt",
       "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_11_16.txt",
       "date": "2026-11-16"
-    },
-    {
-      "name": "BoundMarketList_AMEX_Yahoo_2026_11_13.txt",
-      "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_11_13.txt",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "BoundMarketList_AMEX_Yahoo_2026_11_12.txt",
-      "path": "patterns/BoundMarketList_AMEX_Yahoo_2026_11_12.txt",
-      "date": "2026-11-12"
     }
   ],
   "stats": {
-    "total_ml": "63",
-    "total_analysis": "62",
-    "total_top_patterns": "125",
-    "total_detection": "396",
-    "total_stocks": "125",
-    "total_patterns": "521",
-    "totalStocks": 125,
-    "patternFiles": 521,
-    "last_update": "Dec 11, 2026 21:15",
-    "lastUpdate": "Dec 11, 2026 21:15"
+    "total_ml": "60",
+    "total_analysis": "59",
+    "total_top_patterns": "119",
+    "total_detection": "374",
+    "total_stocks": "119",
+    "total_patterns": "493",
+    "totalStocks": 119,
+    "patternFiles": 493,
+    "last_update": "Dec 14, 2026 21:12",
+    "lastUpdate": "Dec 14, 2026 21:12"
   }
 }
