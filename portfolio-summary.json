@@ -1,173 +1,173 @@
 {
-  "generated_at": "2026-12-17T21:00:08.786858",
+  "generated_at": "2026-12-18T21:00:06.177614",
   "total_positions": 102,
-  "avg_1m_return": -3.51,
+  "avg_1m_return": 1.35,
   "sell_signal_count": 0,
   "top_gainer": {
     "symbol": "KYMR",
-    "return_1m": 28.14
+    "return_1m": 33.18
   },
   "top_gainers": [
     {
       "symbol": "KYMR",
-      "price": 155.2100067138672,
-      "return_1m": 28.14,
-      "return_3m": 31.9,
-      "return_6m": 56.07,
-      "return_1y": 94.91,
+      "price": 159.0,
+      "return_1m": 33.18,
+      "return_3m": 35.12,
+      "return_6m": 59.88,
+      "return_1y": 89.31,
       "signal_count": 0
     },
     {
       "symbol": "KODK",
-      "price": 9.850000381469727,
-      "return_1m": 18.11,
-      "return_3m": 0.92,
-      "return_6m": -1.1,
-      "return_1y": 22.21,
+      "price": 10.199999809265137,
+      "return_1m": 27.82,
+      "return_3m": 4.51,
+      "return_6m": 2.41,
+      "return_1y": 22.45,
       "signal_count": 0
     },
     {
       "symbol": "PLTR",
-      "price": 182.9600067138672,
-      "return_1m": 16.78,
-      "return_3m": -0.07,
-      "return_6m": 53.1,
-      "return_1y": -1.47,
-      "signal_count": 0
-    },
-    {
-      "symbol": "APP",
-      "price": 448.2099914550781,
-      "return_1m": 14.66,
-      "return_3m": 35.75,
-      "return_6m": -4.51,
-      "return_1y": -35.45,
-      "signal_count": 0
-    },
-    {
-      "symbol": "MU",
-      "price": 801.7899780273438,
-      "return_1m": 13.69,
-      "return_3m": -23.2,
-      "return_6m": -33.81,
-      "return_1y": 222.72,
-      "signal_count": 0
-    },
-    {
-      "symbol": "HUM",
-      "price": 429.1099853515625,
-      "return_1m": 11.23,
-      "return_3m": 13.35,
-      "return_6m": 18.96,
-      "return_1y": 65.18,
+      "price": 194.8000030517578,
+      "return_1m": 26.76,
+      "return_3m": 6.4,
+      "return_6m": 63.01,
+      "return_1y": 0.73,
       "signal_count": 0
     },
     {
       "symbol": "MX",
-      "price": 2.5399999618530273,
-      "return_1m": 10.43,
-      "return_3m": -20.63,
-      "return_6m": -55.9,
-      "return_1y": -2.68,
+      "price": 2.880000114440918,
+      "return_1m": 26.32,
+      "return_3m": -10.0,
+      "return_6m": -50.0,
+      "return_1y": 5.88,
+      "signal_count": 0
+    },
+    {
+      "symbol": "MU",
+      "price": 859.8099975585938,
+      "return_1m": 24.53,
+      "return_3m": -17.64,
+      "return_6m": -29.02,
+      "return_1y": 223.46,
+      "signal_count": 0
+    },
+    {
+      "symbol": "APP",
+      "price": 450.0799865722656,
+      "return_1m": 18.75,
+      "return_3m": 36.32,
+      "return_6m": -4.11,
+      "return_1y": -37.61,
       "signal_count": 0
     },
     {
       "symbol": "META",
-      "price": 677.9099731445312,
-      "return_1m": 9.98,
-      "return_3m": -8.55,
-      "return_6m": 20.23,
-      "return_1y": 2.03,
+      "price": 703.7999877929688,
+      "return_1m": 18.04,
+      "return_3m": -5.05,
+      "return_6m": 24.82,
+      "return_1y": 6.84,
       "signal_count": 0
     },
     {
-      "symbol": "CCJ",
-      "price": 67.81999969482422,
-      "return_1m": 8.62,
-      "return_3m": -27.26,
-      "return_6m": -36.66,
-      "return_1y": -22.56,
+      "symbol": "LGN",
+      "price": 40.41999816894531,
+      "return_1m": 15.19,
+      "return_3m": -25.96,
+      "return_6m": -54.17,
+      "return_1y": -8.45,
       "signal_count": 0
     },
     {
-      "symbol": "DGII",
-      "price": 59.939998626708984,
-      "return_1m": 7.17,
-      "return_3m": -17.6,
-      "return_6m": -12.85,
-      "return_1y": 37.57,
+      "symbol": "HUM",
+      "price": 431.75,
+      "return_1m": 13.62,
+      "return_3m": 14.04,
+      "return_6m": 19.69,
+      "return_1y": 67.01,
+      "signal_count": 0
+    },
+    {
+      "symbol": "CCL",
+      "price": 31.25,
+      "return_1m": 13.35,
+      "return_3m": 40.07,
+      "return_6m": 3.51,
+      "return_1y": 0.42,
       "signal_count": 0
     }
   ],
   "top_losers": [
     {
-      "symbol": "PACB",
-      "price": 1.3300000429153442,
-      "return_1m": -27.32,
-      "return_3m": -2.21,
-      "signal_count": 0
-    },
-    {
       "symbol": "SATS",
-      "price": 66.33999633789062,
-      "return_1m": -25.73,
-      "return_3m": -29.88,
-      "signal_count": 0
-    },
-    {
-      "symbol": "APLD",
-      "price": 11.0,
-      "return_1m": -23.88,
-      "return_3m": -60.98,
+      "price": 71.7300033569336,
+      "return_1m": -19.66,
+      "return_3m": -24.18,
       "signal_count": 0
     },
     {
       "symbol": "DDS",
-      "price": 460.69000244140625,
-      "return_1m": -20.18,
-      "return_3m": -27.89,
+      "price": 461.239990234375,
+      "return_1m": -17.53,
+      "return_3m": -27.8,
       "signal_count": 0
     },
     {
-      "symbol": "MAIA",
-      "price": 1.0499999523162842,
-      "return_1m": -19.23,
-      "return_3m": -21.05,
+      "symbol": "APLD",
+      "price": 11.579999923706055,
+      "return_1m": -17.17,
+      "return_3m": -58.92,
       "signal_count": 0
     },
     {
-      "symbol": "NVDA",
-      "price": 123.27999877929688,
-      "return_1m": -18.34,
-      "return_3m": -45.78,
-      "signal_count": 0
-    },
-    {
-      "symbol": "MSFT",
-      "price": 422.2900085449219,
-      "return_1m": -16.76,
-      "return_3m": -15.81,
-      "signal_count": 0
-    },
-    {
-      "symbol": "MUR",
-      "price": 27.65999984741211,
-      "return_1m": -16.66,
-      "return_3m": -23.55,
-      "signal_count": 0
-    },
-    {
-      "symbol": "APA",
-      "price": 38.04999923706055,
-      "return_1m": -16.41,
-      "return_3m": -13.15,
+      "symbol": "PACB",
+      "price": 1.4700000286102295,
+      "return_1m": -16.48,
+      "return_3m": 8.09,
       "signal_count": 0
     },
     {
       "symbol": "CRM",
-      "price": 159.24000549316406,
-      "return_1m": -16.37,
-      "return_3m": -32.65,
+      "price": 157.66000366210938,
+      "return_1m": -13.99,
+      "return_3m": -33.31,
+      "signal_count": 0
+    },
+    {
+      "symbol": "MUR",
+      "price": 27.799999237060547,
+      "return_1m": -13.58,
+      "return_3m": -23.16,
+      "signal_count": 0
+    },
+    {
+      "symbol": "INDB",
+      "price": 70.02999877929688,
+      "return_1m": -12.81,
+      "return_3m": -13.07,
+      "signal_count": 0
+    },
+    {
+      "symbol": "APA",
+      "price": 39.13999938964844,
+      "return_1m": -12.28,
+      "return_3m": -10.66,
+      "signal_count": 0
+    },
+    {
+      "symbol": "MSFT",
+      "price": 439.20001220703125,
+      "return_1m": -11.86,
+      "return_3m": -12.44,
+      "signal_count": 0
+    },
+    {
+      "symbol": "SLSR",
+      "price": 4.929999828338623,
+      "return_1m": -10.04,
+      "return_3m": -33.47,
       "signal_count": 0
     }
   ],
