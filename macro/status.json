@@ -7,27 +7,26 @@
     "yoy_pct": 3.73
   },
   "cpi_core": {
-    "latest_date": "2026-11-01",
-    "mom_pct": 0.24,
-    "ann_3m_pct": 3.56,
-    "ann_6m_pct": 2.76,
-    "yoy_pct": 2.93
+    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL"
   },
   "cpi_shelter": {
-    "latest_date": "2026-11-01",
-    "mom_pct": 0.41,
-    "ann_3m_pct": 4.5,
-    "ann_6m_pct": 3.29,
-    "yoy_pct": 3.71
+    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAH1"
   },
   "cpi_ex_shelter": {
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SA0L2"
   },
   "ppi_final_demand": {
-    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIFIS"
+    "latest_date": "2026-11-01",
+    "mom_pct": -0.13,
+    "ann_3m_pct": 5.65,
+    "ann_6m_pct": 3.68,
+    "yoy_pct": 5.74
   },
   "median_cpi_saar": {
-    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MEDCPIM158SFRBCLE"
+    "latest": 3.49,
+    "latest_date": "2026-11-01",
+    "avg_3m": 3.32,
+    "avg_6m": 2.88
   },
   "sticky_core_cpi_saar": {
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CORESTICKM159SFRBATL"
@@ -36,13 +35,13 @@
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIE"
   },
   "breakeven_10y": {
-    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
+    "latest": 2.14,
+    "latest_date": "2026-12-18",
+    "avg_3m": 2.12,
+    "avg_6m": 2.1
   },
   "real_yield_10y": {
-    "latest": 2.86,
-    "latest_date": "2026-12-17",
-    "avg_3m": 2.81,
-    "avg_6m": 2.8
+    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
   },
   "mich_inflation_expectations": {
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MICH"
@@ -95,8 +94,8 @@
   "pressure_index": {
     "signals": {
       "oil": -1,
-      "shelter": 1,
-      "core_cpi_3m_vs_6m": 1
+      "median_cpi_trend": 1,
+      "inflation_expectations": 1
     },
     "total": 1,
     "regime": "MILD INFLATIONARY"
@@ -105,8 +104,8 @@
     "oil": "falling",
     "gasoline": "unknown"
   },
-  "median_cpi_trend_word": "unknown",
-  "inflation_expectations_trend_word": "unknown",
-  "median_cpi_level_word": "unknown",
-  "generated_at": "2026-12-19T14:47:24.828020+00:00"
+  "median_cpi_trend_word": "rising",
+  "inflation_expectations_trend_word": "rising",
+  "median_cpi_level_word": "elevated",
+  "generated_at": "2026-12-20T14:47:27.085287+00:00"
 }
