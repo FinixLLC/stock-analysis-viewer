@@ -7,7 +7,11 @@
     "yoy_pct": 3.73
   },
   "cpi_core": {
-    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL"
+    "latest_date": "2026-11-01",
+    "mom_pct": 0.24,
+    "ann_3m_pct": 3.56,
+    "ann_6m_pct": 2.76,
+    "yoy_pct": 2.93
   },
   "cpi_shelter": {
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAH1"
@@ -16,17 +20,10 @@
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SA0L2"
   },
   "ppi_final_demand": {
-    "latest_date": "2026-11-01",
-    "mom_pct": -0.13,
-    "ann_3m_pct": 5.65,
-    "ann_6m_pct": 3.68,
-    "yoy_pct": 5.74
+    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIFIS"
   },
   "median_cpi_saar": {
-    "latest": 3.49,
-    "latest_date": "2026-11-01",
-    "avg_3m": 3.32,
-    "avg_6m": 2.88
+    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MEDCPIM158SFRBCLE"
   },
   "sticky_core_cpi_saar": {
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CORESTICKM159SFRBATL"
@@ -47,8 +44,7 @@
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MICH"
   },
   "oil": {
-    "latest": 77.73,
-    "chg_3m_pct": -24.99
+    "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO"
   },
   "gasoline": {
     "error": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW"
@@ -93,19 +89,18 @@
   },
   "pressure_index": {
     "signals": {
-      "oil": -1,
-      "median_cpi_trend": 1,
+      "core_cpi_3m_vs_6m": 1,
       "inflation_expectations": 1
     },
-    "total": 1,
+    "total": 2,
     "regime": "MILD INFLATIONARY"
   },
   "energy_trend": {
-    "oil": "falling",
+    "oil": "unknown",
     "gasoline": "unknown"
   },
-  "median_cpi_trend_word": "rising",
+  "median_cpi_trend_word": "unknown",
   "inflation_expectations_trend_word": "rising",
-  "median_cpi_level_word": "elevated",
-  "generated_at": "2026-12-20T14:47:27.085287+00:00"
+  "median_cpi_level_word": "unknown",
+  "generated_at": "2026-12-21T14:47:32.588008+00:00"
 }
