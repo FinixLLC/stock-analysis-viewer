@@ -12,35 +12,38 @@ table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 0.8
 td { padding: 6px 8px; border-bottom: 1px solid #d9d2bd; }
 .meta { color: #6b6455; font-size: 0.82rem; margin-top: 6px; }
 </style></head><body><div class="wrap">
-<h1>Inflation Pulse <span class="regime">MILD INFLATIONARY</span> (score +2)</h1>
-<p class="meta">Generated 2026-12-21 14:47:32 UTC</p>
+<h1>Inflation Pulse <span class="regime">MILD INFLATIONARY</span> (score +1)</h1>
+<p class="meta">Generated 2026-12-22 14:45:12 UTC</p>
 <pre><think>
-Okay, so I need to write a regime note for a long-only equity portfolio focused on rate-sensitive growth stocks. The user provided a specific structure and some data, but I notice that a lot of the data points are showing errors, like 403 Forbidden or not found. That means I can't access some of the necessary data, so I have to work around that.
+Okay, I need to write a regime note for a long-only equity portfolio focused on rate-sensitive growth stocks. The user provided specific data and a structure to follow. Let me break this down step by step.
 
-First, I'll start by filling in the Inflation Regime. The pressure_index.regime is given as "MILD INFLATIONARY," so that's straightforward.
+First, I'll look at the data provided. The inflation regime is "MILD INFLATIONARY." The 3M Core CPI is 3.56%, which is higher than the 6M Core CPI of 2.76%, so it's accelerating. The 6M Core CPI is 2.76%. Median CPI is 3.49% SAAR, which is elevated and rising. Shelter's 3M annualized is 4.5%, up from 3.29%, so it's accelerating. Energy shows oil and gasoline both falling. Wage pressure is 2.97% YoY, which is moderate. Inflation expectations are rising. The Cleveland Fed nowcast for December CPI MoM is 0.05%.
 
-Next, looking at the 3M Core CPI, the annualized value is 3.56%. Comparing it to the 6M Core CPI of 2.76%, it's accelerating because 3.56 is higher than 2.76. So I'll note that as accelerating.
+Now, I need to structure the note exactly as specified. I'll start with the regime label, then list each data point with the correct trend indicators. For the paragraph, I need to separate underlying momentum and forward-looking risk.
 
-For the 6M Core CPI, it's 2.76%, which is just a value without a trend comparison here.
+Underlying momentum includes 3M Core CPI vs 6M, Median CPI trend, and Shelter trend. All these are accelerating or rising, indicating inflation is still strong. Forward-looking factors are oil, gasoline, and inflation expectations. Oil and gas are falling, which is a positive, but expectations are rising, which could be a risk.
 
-The Median CPI line is a bit tricky. The data shows "unknown" for both level and trend, so I have to use exactly those words as instructed. I can't substitute anything else.
+I need to explain that while current inflation is strong, the falling energy prices might help in the short term, but rising expectations could cause future issues. Since the portfolio is in rate-sensitive growth stocks, sustained inflation could lead to higher interest rates, which is bad for growth stocks. However, the current data shows a mix, so the environment is favorable but with some risks.
 
-Shelter data is missing due to an error, so I can't include it. I'll have to skip that part or maybe note that it's unavailable.
+I should make sure not to use markdown, keep it plain text, and follow the exact structure without inventing numbers. Also, ensure that level and trend are treated separately and not conflated. I'll avoid any markdown formatting and stick strictly to the user's instructions.
+</think>
 
-Energy is given as "oil unknown, gasoline unknown," so I have to use that exact phrase without any changes.
-
-Wage pressure data is also missing, so I can't provide a YoY value or a description. I'll have to leave that out or indicate it's unavailable.
-
-Inflation Expectations are given as "rising," so that's clear. The Cleveland Fed nowcast for the current month's CPI MoM is 0.05%, which is a small increase.
-
-Now, moving on to the paragraph. I need to separate the signals into underlying inflation momentum and forward-looking risk. Underlying momentum includes 3M vs 6M Core CPI, Median CPI trend, and Shelter trend. Since Shelter is missing, I'll focus on Core CPI and Median CPI. Core CPI is accelerating, but Median CPI's trend is unknown, so it's a bit unclear. 
-
-Forward-looking risk includes oil, gasoline, and inflation expectations. Both oil and gasoline are unknown, but inflation expectations are rising, which is a concern. 
-
-Putting it together, the momentum is mixed because Core CPI is up but Median CPI is unknown. The forward risk is building because inflation expectations are rising. This combination is somewhat unfavorable for growth stocks because rising expectations can lead to tighter monetary policy, which might hurt growth-oriented equities. However, the current momentum isn't too strong, so it's a moderate concern.
-
-I need to make sure I don't conflate level and trend, and I have to use the exact phrases provided. Also, I should avoid any markdown and keep it in plain text as specified.</pre>
+Inflation Regime: MILD INFLATIONARY  
+3M Core CPI (annualized): 3.56% accelerating  
+6M Core CPI (annualized): 2.76%  
+Median CPI (level & trend): 3.49% SAAR — elevated, rising  
+Shelter: 4.5% accelerating  
+Energy (oil/gas 3-month trend): oil falling, gasoline falling  
+Wage pressure (YoY): 2.97% moderate — wage growth is steady but not overheating  
+Inflation Expectations (5Y/10Y breakeven & UMich, combined trend): rising  
+Cleveland Fed daily nowcast (current month CPI MoM):</pre>
 <h2 style="font-size:1rem;margin-top:24px;">Pressure Index components</h2>
-<table><tr><td>core_cpi_3m_vs_6m</td><td>+1</td></tr>
+<table><tr><td>oil</td><td>-1</td></tr>
+<tr><td>gasoline</td><td>-1</td></tr>
+<tr><td>shelter</td><td>+1</td></tr>
+<tr><td>core_cpi_3m_vs_6m</td><td>+1</td></tr>
+<tr><td>wage_growth</td><td>-1</td></tr>
+<tr><td>philly_fed_prices_paid</td><td>0</td></tr>
+<tr><td>median_cpi_trend</td><td>+1</td></tr>
 <tr><td>inflation_expectations</td><td>+1</td></tr></table>
 </div></body></html>
