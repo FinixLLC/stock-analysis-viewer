@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:17:55.687599",
+  "generated_at": "2026-12-24T13:20:29.887896",
   "overall": "critical",
   "checks": [
     {
@@ -46,21 +46,21 @@
     },
     {
       "name": "m1max's own ~/viewer checkout",
-      "status": "warn",
-      "detail": "3 commit(s) behind origin/main",
+      "status": "ok",
+      "detail": "Up to date with origin/main",
       "last_success": null
     },
     {
       "name": "Portfolio summary (Lenovo, 9pm weekdays)",
-      "status": "warn",
-      "detail": "last changed 2026-12-22 (1d ago)",
-      "last_success": "2026-12-22T21:14:35"
+      "status": "ok",
+      "detail": "last changed 2026-12-23 (0d ago)",
+      "last_success": "2026-12-23T21:12:58"
     },
     {
       "name": "Top picks (Lenovo, 6:30pm weekdays)",
-      "status": "warn",
-      "detail": "last changed 2026-12-22 (1d ago)",
-      "last_success": "2026-12-22T21:14:35"
+      "status": "ok",
+      "detail": "last changed 2026-12-23 (0d ago)",
+      "last_success": "2026-12-23T21:12:58"
     },
     {
       "name": "Ticker-research index (weekly, Sun 1am)",
@@ -71,7 +71,7 @@
     {
       "name": "NewsAgent dashboard",
       "status": "critical",
-      "detail": "Last generated 2026-12-22 06:00 (54h ago)",
+      "detail": "Last generated 2026-12-22 06:00 (55h ago)",
       "last_success": null
     },
     {
