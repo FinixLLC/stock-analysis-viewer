@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:18:28.566127",
+  "generated_at": "2026-12-24T12:17:55.687599",
   "overall": "critical",
   "checks": [
     {
@@ -16,20 +16,20 @@
     },
     {
       "name": "Price data freshness (Lenovo Mongo)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: 2026-12-21; NYSE_Yahoo: 2026-12-22",
+      "status": "critical",
+      "detail": "Expected at least 2026-12-23. NASDAQ_Yahoo: 2026-12-22; NYSE_Yahoo: 2026-12-23",
       "last_success": null
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "ok",
-      "detail": "Through 2026-12-21. NASDAQ_Yahoo: 4779/4885 active current (98%), 4779/5953 of all; NYSE_Yahoo: 2402/2421 active current (99%), 2402/2734 of all; AMEX_Yahoo: 279/281 active current (99%), 279/317 of all",
+      "status": "critical",
+      "detail": "Through 2026-12-23. NASDAQ_Yahoo: 581/4885 active current (12%), 581/5953 of all; NYSE_Yahoo: 2344/2421 active current (97%), 2344/2734 of all; AMEX_Yahoo: 258/281 active current (92%), 258/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-12-08 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-12-08 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-12-08 0.0%, 0 symbols with duplicate bars",
+      "status": "critical",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-12-10 0.0%, 0 symbols with duplicate bars, thin days 2026-12-23 (581/4746); NYSE_Yahoo: worst NaN day 2026-12-10 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-12-10 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
@@ -47,37 +47,37 @@
     {
       "name": "m1max's own ~/viewer checkout",
       "status": "warn",
-      "detail": "1 commit(s) behind origin/main",
+      "detail": "3 commit(s) behind origin/main",
       "last_success": null
     },
     {
       "name": "Portfolio summary (Lenovo, 9pm weekdays)",
-      "status": "ok",
-      "detail": "last changed 2026-12-22 (0d ago)",
+      "status": "warn",
+      "detail": "last changed 2026-12-22 (1d ago)",
       "last_success": "2026-12-22T21:14:35"
     },
     {
       "name": "Top picks (Lenovo, 6:30pm weekdays)",
-      "status": "ok",
-      "detail": "last changed 2026-12-22 (0d ago)",
+      "status": "warn",
+      "detail": "last changed 2026-12-22 (1d ago)",
       "last_success": "2026-12-22T21:14:35"
     },
     {
       "name": "Ticker-research index (weekly, Sun 1am)",
       "status": "critical",
-      "detail": "last changed 2026-11-15 (37d ago)",
+      "detail": "last changed 2026-11-15 (38d ago)",
       "last_success": "2026-11-15T15:13:05"
     },
     {
       "name": "NewsAgent dashboard",
-      "status": "ok",
-      "detail": "Last generated 2026-12-22 06:00",
+      "status": "critical",
+      "detail": "Last generated 2026-12-22 06:00 (54h ago)",
       "last_success": null
     },
     {
       "name": "Today's scheduled cron jobs",
-      "status": "ok",
-      "detail": "3/3 due so far, all logged",
+      "status": "warn",
+      "detail": "No log yet for: ranking (2:00am)",
       "last_success": null
     }
   ]
