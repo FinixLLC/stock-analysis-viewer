@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:18:37.421741",
+  "generated_at": "2026-12-25T04:17:37.192035",
   "overall": "critical",
   "checks": [
     {
@@ -16,20 +16,20 @@
     },
     {
       "name": "Price data freshness (Lenovo Mongo)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: 2026-12-23; NYSE_Yahoo: 2026-12-24",
+      "status": "critical",
+      "detail": "Expected at least 2026-12-24. NASDAQ_Yahoo: 2026-12-23; NYSE_Yahoo: 2026-12-24",
       "last_success": null
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "ok",
-      "detail": "Through 2026-12-23. NASDAQ_Yahoo: 4750/4885 active current (97%), 4750/5953 of all; NYSE_Yahoo: 2400/2421 active current (99%), 2400/2734 of all; AMEX_Yahoo: 279/281 active current (99%), 279/317 of all",
+      "status": "critical",
+      "detail": "Through 2026-12-24. NASDAQ_Yahoo: 455/4883 active current (9%), 455/5953 of all; NYSE_Yahoo: 2325/2420 active current (96%), 2325/2734 of all; AMEX_Yahoo: 265/281 active current (94%), 265/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "ok",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-12-10 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-12-10 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-12-10 0.0%, 0 symbols with duplicate bars",
+      "status": "critical",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-12-11 0.0%, 0 symbols with duplicate bars, thin days 2026-12-24 (455/4744); NYSE_Yahoo: worst NaN day 2026-12-11 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-12-11 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
@@ -46,8 +46,8 @@
     },
     {
       "name": "m1max's own ~/viewer checkout",
-      "status": "warn",
-      "detail": "1 commit(s) behind origin/main",
+      "status": "ok",
+      "detail": "Up to date with origin/main",
       "last_success": null
     },
     {
@@ -71,13 +71,13 @@
     {
       "name": "NewsAgent dashboard",
       "status": "critical",
-      "detail": "Last generated 2026-12-22 06:00 (64h ago)",
+      "detail": "Last generated 2026-12-22 06:00 (70h ago)",
       "last_success": null
     },
     {
       "name": "Today's scheduled cron jobs",
-      "status": "warn",
-      "detail": "No log yet for: ranking (2:00am)",
+      "status": "ok",
+      "detail": "1/3 due so far, all logged",
       "last_success": null
     }
   ]
