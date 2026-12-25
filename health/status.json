@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:17:38.900324",
+  "generated_at": "2026-12-25T07:17:49.606462",
   "overall": "critical",
   "checks": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "PaoBull cache: working vs. published",
-      "status": "warn",
-      "detail": "working 465 tickers, published 464 tickers \u2014 1 tickers pending publish",
+      "status": "ok",
+      "detail": "working 465 tickers, published 465 tickers",
       "last_success": null
     },
     {
