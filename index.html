@@ -586,8 +586,11 @@
              views (RULES_v1, approved 2026-12-24): how often a stock appeared
              on the daily Top 50 lists, not a new rating or a better pick. -->
         <div class="top-picks" id="persist-section" role="region" aria-labelledby="persist-heading">
-            <h2 id="persist-heading">🗓️ Weekly &amp; Monthly: Most Frequent in the Daily Scans</h2>
-            <p style="color:#777;font-size:0.85em;margin:-12px 0 16px;">How often each stock appeared on the daily Top 50 scans (NYSE and NASDAQ) over the last 5 trading sessions (weekly) or 20 (monthly), with its average and latest composite score.<br>Descriptive only: repeated appearances have not been shown to predict returns. Pattern-based scan candidates, not investment recommendations.</p>
+            <h2 id="persist-heading">🗓️ Weekly &amp; Monthly: Most Repeated Daily Scan Appearances</h2>
+            <p style="color:#777;font-size:0.85em;margin:-12px 0 6px;">How often each stock appeared on the daily Top 50 scans (NYSE and NASDAQ) over the last 5 trading sessions (weekly) or 20 (monthly). A stock must appear on at least 2 of 5 (weekly) or 5 of 20 (monthly) scan days to be listed.</p>
+            <p style="color:#777;font-size:0.85em;margin:0 0 6px;"><strong>Ranking:</strong> appearances (most first), then average composite score (highest first), then latest composite score (highest first).</p>
+            <p style="color:#777;font-size:0.85em;margin:0 0 6px;"><strong>Composite score (0&ndash;100):</strong> the scanner's weighted combination of pattern quality, momentum, volatility and volume, minus a risk penalty. It rates how closely a chart matches the scanner's setups. It is not a probability or a forecast. Our retrospective tests have not established that either the composite score or repeated appearances predict future returns. <strong>Distinct patterns:</strong> how many separate pattern detections lie behind the appearances; one pattern seen every day counts once.</p>
+            <p style="color:#777;font-size:0.85em;margin:0 0 16px;">Descriptive only. Pattern-based scan candidates, not investment recommendations.</p>
             <div id="persist-content" aria-live="polite">
                 <div class="loading-state"><span class="spinner"></span> Loading weekly and monthly lists...</div>
             </div>
@@ -1415,12 +1418,17 @@
                     return;
                 }
                 box.innerHTML = lists.map(d => `
-                    <h3 style="margin:10px 0 8px;color:#444;">${d.kind === 'weekly' ? 'Weekly' : 'Monthly'} (${d.period}, scans through ${d.through})</h3>
-                    ${d.record === 'backfilled' ? '<p style="color:#92400e;font-size:0.85em;margin:-4px 0 8px;">Reconstructed later from archived daily scans, not recorded at the time.</p>' : ''}
+                    <h3 style="margin:10px 0 8px;color:#444;">${d.kind === 'weekly' ? 'Weekly' : 'Monthly'} (${d.period}, scans through ${d.through})
+                        ${d.record === 'live'
+                            ? '<span style="margin-left:10px;padding:3px 10px;border-radius:12px;font-size:0.7em;font-weight:700;letter-spacing:0.03em;background:#e0e7ff;color:#1e3a8a;border:1px solid #1e3a8a;">LIVE RECORD</span>'
+                            : '<span style="margin-left:10px;padding:3px 10px;border-radius:12px;font-size:0.7em;font-weight:700;letter-spacing:0.03em;background:#fef3c7;color:#92400e;border:1px solid #92400e;">RECONSTRUCTED</span>'}</h3>
+                    <p style="color:${d.record === 'live' ? '#1e3a8a' : '#92400e'};font-size:0.85em;margin:-4px 0 8px;">${d.record === 'live'
+                        ? 'Recorded by the scheduled process at the time, and kept unchanged.'
+                        : 'Generated later from archived daily scans, not recorded at the time.'}</p>
                     <table style="width:100%;border-collapse:collapse;margin-bottom:18px;font-size:0.95em;">
                         <thead><tr style="text-align:left;color:#666;border-bottom:1px solid #ddd;">
                             <th style="padding:6px;">#</th><th style="padding:6px;">Stock</th><th style="padding:6px;">Appearances</th>
-                            <th style="padding:6px;">Average score</th><th style="padding:6px;">Latest score</th></tr></thead>
+                            <th style="padding:6px;">Average score</th><th style="padding:6px;">Latest score</th><th style="padding:6px;">Distinct patterns</th></tr></thead>
                         <tbody>${(d.picks || []).map(p => `
                             <tr style="border-bottom:1px solid #eee;">
                                 <td style="padding:6px;">${p.rank}</td>
@@ -1428,6 +1436,7 @@
                                 <td style="padding:6px;">${p.appearances}/${p.window}</td>
                                 <td style="padding:6px;">${(p.avg_score ?? 0).toFixed(1)}</td>
                                 <td style="padding:6px;">${(p.latest_score ?? 0).toFixed(1)} <span style="color:#999;">(${p.latest_day})</span></td>
+                                <td style="padding:6px;">${p.patterns_seen ?? ''}</td>
                             </tr>`).join('')}</tbody>
                     </table>`).join('');
             } catch (err) {
