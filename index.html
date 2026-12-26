@@ -594,6 +594,18 @@
         </div>
 
 
+        <!-- Weekly / Monthly: most frequent in the daily scans. Descriptive
+             views (RULES_v1, approved 2026-12-24): how often a stock appeared
+             on the daily Top 50 lists, not a new rating or a better pick. -->
+        <div class="top-picks" id="persist-section" role="region" aria-labelledby="persist-heading">
+            <h2 id="persist-heading">🗓️ Weekly &amp; Monthly: Most Frequent in the Daily Scans</h2>
+            <p style="color:#777;font-size:0.85em;margin:-12px 0 16px;">How often each stock appeared on the daily Top 50 scans (NYSE and NASDAQ) over the last 5 trading sessions (weekly) or 20 (monthly), with its average and latest composite score.<br>Descriptive only: repeated appearances have not been shown to predict returns. Pattern-based scan candidates, not investment recommendations.</p>
+            <div id="persist-content" aria-live="polite">
+                <div class="loading-state"><span class="spinner"></span> Loading weekly and monthly lists...</div>
+            </div>
+        </div>
+
+
         <!-- ── Tool Tabs ───────────────────────────────────────────────────── -->
         <div class="tool-tabs" role="region" aria-label="Analysis tools">
             <div class="tab-strip" role="tablist">
@@ -1384,6 +1396,45 @@
                 : '<div class="no-picks">No picks available today. Check back after the next analysis run.</div>';
         }
 
+        // ── Weekly / Monthly views (weekly-picks.json, monthly-picks.json):
+        // descriptive counts of appearances on the daily Top 50; a 404 is the
+        // normal state before the first list is published. ────────────────
+
+        async function loadPersistPicks() {
+            const box = document.getElementById('persist-content');
+            const one = async (kind) => {
+                const res = await fetch(kind + '-picks.json?_=' + Date.now());
+                if (res.status === 404) return null;
+                if (!res.ok) throw new Error('fetch failed: ' + res.status);
+                return res.json();
+            };
+            try {
+                const lists = (await Promise.all([one('weekly'), one('monthly')])).filter(Boolean);
+                if (lists.length === 0) {
+                    box.innerHTML = '<div class="no-picks">The first weekly list appears after the first full week of scans.</div>';
+                    return;
+                }
+                box.innerHTML = lists.map(d => `
+                    <h3 style="margin:10px 0 8px;color:#444;">${d.kind === 'weekly' ? 'Weekly' : 'Monthly'} (${d.period}, scans through ${d.through})</h3>
+                    ${d.record === 'backfilled' ? '<p style="color:#92400e;font-size:0.85em;margin:-4px 0 8px;">Reconstructed later from archived daily scans, not recorded at the time.</p>' : ''}
+                    <table style="width:100%;border-collapse:collapse;margin-bottom:18px;font-size:0.95em;">
+                        <thead><tr style="text-align:left;color:#666;border-bottom:1px solid #ddd;">
+                            <th style="padding:6px;">#</th><th style="padding:6px;">Stock</th><th style="padding:6px;">Appearances</th>
+                            <th style="padding:6px;">Average score</th><th style="padding:6px;">Latest score</th></tr></thead>
+                        <tbody>${(d.picks || []).map(p => `
+                            <tr style="border-bottom:1px solid #eee;">
+                                <td style="padding:6px;">${p.rank}</td>
+                                <td style="padding:6px;"><a href="https://finance.yahoo.com/quote/${p.ticker}" target="_blank" style="color:inherit;">${p.ticker}</a></td>
+                                <td style="padding:6px;">${p.appearances}/${p.window}</td>
+                                <td style="padding:6px;">${(p.avg_score ?? 0).toFixed(1)}</td>
+                                <td style="padding:6px;">${(p.latest_score ?? 0).toFixed(1)} <span style="color:#999;">(${p.latest_day})</span></td>
+                            </tr>`).join('')}</tbody>
+                    </table>`).join('');
+            } catch (err) {
+                box.innerHTML = '<div class="error-alert">Unable to load the weekly and monthly lists. Please try refreshing the page.</div>';
+            }
+        }
+
         // ── Forming / Early Watch (forming-picks.json, Cup & Handle
         // pre-breakout candidates) -- deliberately NOT styled or worded like
         // a confirmed pick; this closes the gap where a handle could form
@@ -1505,7 +1556,8 @@
                 loadFiles(),
                 loadTopPicks(),
                 loadTop3Picks(),
-                loadFormingPicks()
+                loadFormingPicks(),
+                loadPersistPicks()
             ]).then(() => {
                 btn.disabled = false;
                 btn.innerHTML = '🔄 Refresh';
@@ -1521,6 +1573,7 @@
         loadTopPicks();
         loadTop3Picks();
         loadFormingPicks();
+        loadPersistPicks();
     </script>
 </body>
 </html>

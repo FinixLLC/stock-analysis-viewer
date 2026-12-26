@@ -1,0 +1,61 @@
+{
+ "kind": "weekly",
+ "period": "2026-W51",
+ "through": "2026-12-18",
+ "window_scan_days": 5,
+ "generated": "2026-12-24T23:34:36-08:00",
+ "record": "backfilled",
+ "note": "Most frequent stocks in the daily scans; descriptive, not investment recommendations.",
+ "picks": [
+  {
+   "rank": 1,
+   "ticker": "CCI",
+   "appearances": 5,
+   "window": 5,
+   "avg_score": 54.32,
+   "latest_score": 56.1,
+   "latest_day": "2026-12-18",
+   "patterns_seen": 3
+  },
+  {
+   "rank": 2,
+   "ticker": "TDY",
+   "appearances": 5,
+   "window": 5,
+   "avg_score": 47.36,
+   "latest_score": 52.1,
+   "latest_day": "2026-12-18",
+   "patterns_seen": 1
+  },
+  {
+   "rank": 3,
+   "ticker": "CCL",
+   "appearances": 5,
+   "window": 5,
+   "avg_score": 46.78,
+   "latest_score": 51.3,
+   "latest_day": "2026-12-18",
+   "patterns_seen": 3
+  },
+  {
+   "rank": 4,
+   "ticker": "CVNA",
+   "appearances": 5,
+   "window": 5,
+   "avg_score": 46.26,
+   "latest_score": 45.3,
+   "latest_day": "2026-12-18",
+   "patterns_seen": 2
+  },
+  {
+   "rank": 5,
+   "ticker": "CSL",
+   "appearances": 5,
+   "window": 5,
+   "avg_score": 46.12,
+   "latest_score": 46.2,
+   "latest_day": "2026-12-18",
+   "patterns_seen": 1
+  }
+ ]
+}
