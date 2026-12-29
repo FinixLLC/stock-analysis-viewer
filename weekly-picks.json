@@ -1,10 +1,10 @@
 {
  "kind": "weekly",
- "period": "2026-W51",
- "through": "2026-12-18",
+ "period": "2026-W52",
+ "through": "2026-12-24",
  "window_scan_days": 5,
- "generated": "2026-12-24T23:34:36-08:00",
- "record": "backfilled",
+ "generated": "2026-12-26T08:15:01-08:00",
+ "record": "live",
  "note": "Most frequent stocks in the daily scans; descriptive, not investment recommendations.",
  "picks": [
   {
@@ -12,49 +12,49 @@
    "ticker": "CCI",
    "appearances": 5,
    "window": 5,
-   "avg_score": 54.32,
-   "latest_score": 56.1,
-   "latest_day": "2026-12-18",
-   "patterns_seen": 3
+   "avg_score": 69.62,
+   "latest_score": 85.5,
+   "latest_day": "2026-12-24",
+   "patterns_seen": 1
   },
   {
    "rank": 2,
-   "ticker": "TDY",
+   "ticker": "HWM",
    "appearances": 5,
    "window": 5,
-   "avg_score": 47.36,
-   "latest_score": 52.1,
-   "latest_day": "2026-12-18",
+   "avg_score": 68.58,
+   "latest_score": 86.0,
+   "latest_day": "2026-12-24",
    "patterns_seen": 1
   },
   {
    "rank": 3,
-   "ticker": "CCL",
+   "ticker": "RCI",
    "appearances": 5,
    "window": 5,
-   "avg_score": 46.78,
-   "latest_score": 51.3,
-   "latest_day": "2026-12-18",
-   "patterns_seen": 3
+   "avg_score": 65.62,
+   "latest_score": 83.0,
+   "latest_day": "2026-12-24",
+   "patterns_seen": 2
   },
   {
    "rank": 4,
-   "ticker": "CVNA",
+   "ticker": "OUT",
    "appearances": 5,
    "window": 5,
-   "avg_score": 46.26,
-   "latest_score": 45.3,
-   "latest_day": "2026-12-18",
+   "avg_score": 64.98,
+   "latest_score": 86.3,
+   "latest_day": "2026-12-24",
    "patterns_seen": 2
   },
   {
    "rank": 5,
-   "ticker": "CSL",
+   "ticker": "MOS",
    "appearances": 5,
    "window": 5,
-   "avg_score": 46.12,
-   "latest_score": 46.2,
-   "latest_day": "2026-12-18",
+   "avg_score": 63.54,
+   "latest_score": 79.4,
+   "latest_day": "2026-12-24",
    "patterns_seen": 1
   }
  ]

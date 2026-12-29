@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-25T21:13:58.152764",
-  "total_stocks": 5185,
-  "bullish": 2376,
-  "neutral": 662,
-  "bearish": 2147,
+  "generated": "2026-12-28T21:15:20.529059",
+  "total_stocks": 5174,
+  "bullish": 2368,
+  "neutral": 657,
+  "bearish": 2149,
   "sector_counts": {
-    "Healthcare": 516,
-    "Basic Materials": 170,
-    "Other": 1196,
+    "Healthcare": 514,
+    "Basic Materials": 169,
+    "Other": 1192,
     "Industrials": 462,
-    "Financial Services": 1248,
+    "Financial Services": 1247,
     "Technology": 484,
-    "Consumer Cyclical": 338,
+    "Consumer Cyclical": 337,
     "Real Estate": 202,
     "Consumer Defensive": 149,
-    "Communication Services": 148,
+    "Communication Services": 146,
     "Utilities": 82,
     "Energy": 190
   },
   "categories": {
-    "Strong Bull": 40,
-    "Bull": 2336,
-    "Neutral": 662,
-    "Bear": 2110,
-    "Strong Bear": 37,
-    "Blue Sky Candidates": 73,
-    "Bottoming": 316
+    "Strong Bull": 56,
+    "Bull": 2312,
+    "Neutral": 657,
+    "Bear": 2053,
+    "Strong Bear": 96,
+    "Blue Sky Candidates": 68,
+    "Bottoming": 297
   },
   "top_performers_1y": [
     {
@@ -49,30 +49,30 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.4,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:35:24.219000"
+      "updated": "2026-12-29T03:36:21.208000"
     },
     {
       "symbol": "BSP",
       "sector": "Technology",
-      "price": 41.3,
-      "sma20": 41.85,
-      "sma50": 43.43,
-      "sma100": 41.61,
-      "sma200": 24.92,
-      "change1M": -3.6,
-      "change6M": 2753233.3,
-      "change1Y": 1835455.6,
+      "price": 43.01,
+      "sma20": 41.75,
+      "sma50": 43.18,
+      "sma100": 41.6,
+      "sma200": 25.14,
+      "change1M": -7.1,
+      "change6M": 2867566.6,
+      "change1Y": 1911677.8,
       "high52W": 59.5,
       "low52W": 0.0,
-      "distFromHigh": 30.6,
-      "distFromLow": 2753233.3,
+      "distFromHigh": 27.7,
+      "distFromLow": 2867566.6,
       "longTerm": "bull_weak",
       "midTerm": "bull_weak",
       "shortTerm": "bear_weak",
       "pattern": "Long-Term Uptrend",
-      "volumeRatio": 0.16,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:49:19.101000"
+      "volumeRatio": 0.65,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:50:42.030000"
     },
     {
       "symbol": "HAWK",
@@ -95,30 +95,30 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.36,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:35:28.102000"
+      "updated": "2026-12-29T03:36:25.615000"
     },
     {
       "symbol": "AGL",
       "sector": "Healthcare",
-      "price": 92.54,
-      "sma20": 97.61,
-      "sma50": 96.87,
-      "sma100": 93.01,
-      "sma200": 79.88,
-      "change1M": 8.1,
-      "change6M": -13.7,
-      "change1Y": 12788.6,
+      "price": 89.82,
+      "sma20": 97.81,
+      "sma50": 96.9,
+      "sma100": 92.96,
+      "sma200": 80.33,
+      "change1M": 2.6,
+      "change6M": -24.7,
+      "change1Y": 12974.2,
       "high52W": 133.04,
       "low52W": 0.34,
-      "distFromHigh": 30.4,
-      "distFromLow": 27278.7,
+      "distFromHigh": 32.5,
+      "distFromLow": 26474.0,
       "longTerm": "bull_weak",
       "midTerm": "bear",
-      "shortTerm": "bull_weak",
+      "shortTerm": "neutral",
       "pattern": "Trend Breakdown - Warning",
-      "volumeRatio": 0.37,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:48:26.931000"
+      "volumeRatio": 0.46,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:49:53.562000"
     },
     {
       "symbol": "GSIW",
@@ -141,7 +141,7 @@
       "pattern": "Mean Reversion Setup - Bottoming",
       "volumeRatio": 0.0,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:36:40.085000"
+      "updated": "2026-12-29T03:37:36.562000"
     },
     {
       "symbol": "RPGL",
@@ -164,7 +164,30 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.18,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:38:28.801000"
+      "updated": "2026-12-29T03:39:22.628000"
+    },
+    {
+      "symbol": "RYDE",
+      "sector": "Technology",
+      "price": 22.0,
+      "sma20": 18.62,
+      "sma50": 7.92,
+      "sma100": 4.33,
+      "sma200": 2.59,
+      "change1M": 3088.4,
+      "change6M": 3375.5,
+      "change1Y": 6526.5,
+      "high52W": 39.72,
+      "low52W": 0.18,
+      "distFromHigh": 44.6,
+      "distFromLow": 12259.6,
+      "longTerm": "bull_weak",
+      "midTerm": "bull_weak",
+      "shortTerm": "bull_weak",
+      "pattern": "Long-Term Uptrend",
+      "volumeRatio": 0.06,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T05:12:40.285000"
     },
     {
       "symbol": "STFS",
@@ -187,30 +210,7 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.01,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:06.714000"
-    },
-    {
-      "symbol": "RYDE",
-      "sector": "Technology",
-      "price": 19.1,
-      "sma20": 17.54,
-      "sma50": 7.5,
-      "sma100": 4.12,
-      "sma200": 2.49,
-      "change1M": 1998.9,
-      "change6M": 3026.0,
-      "change1Y": 5295.5,
-      "high52W": 39.72,
-      "low52W": 0.18,
-      "distFromHigh": 51.9,
-      "distFromLow": 10630.3,
-      "longTerm": "bull_weak",
-      "midTerm": "bull_weak",
-      "shortTerm": "bull_weak",
-      "pattern": "Long-Term Uptrend",
-      "volumeRatio": 0.0,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T05:11:18.736000"
+      "updated": "2026-12-29T03:38:08.500000"
     },
     {
       "symbol": "CFNB",
@@ -233,53 +233,53 @@
       "pattern": "Strong Long-Term Uptrend",
       "volumeRatio": 1.54,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:35:27.497000"
+      "updated": "2026-12-29T03:36:24.558000"
     },
     {
       "symbol": "JOB",
       "sector": "Industrials",
-      "price": 7.35,
-      "sma20": 5.91,
-      "sma50": 4.64,
-      "sma100": 2.44,
-      "sma200": 1.33,
-      "change1M": 29.2,
-      "change6M": 3400.0,
-      "change1Y": 3768.4,
+      "price": 7.54,
+      "sma20": 5.99,
+      "sma50": 4.79,
+      "sma100": 2.51,
+      "sma200": 1.37,
+      "change1M": 37.1,
+      "change6M": 3490.5,
+      "change1Y": 3670.0,
       "high52W": 7.85,
       "low52W": 0.18,
-      "distFromHigh": 6.4,
-      "distFromLow": 3983.3,
+      "distFromHigh": 3.9,
+      "distFromLow": 4088.9,
       "longTerm": "bull_weak",
       "midTerm": "bull_weak",
       "shortTerm": "bull_weak",
-      "pattern": "Long-Term Uptrend",
-      "volumeRatio": 0.39,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T05:11:05.106000"
+      "pattern": "Full Alignment - Strong Uptrend (Near 52W High)",
+      "volumeRatio": 1.15,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T05:12:27.561000"
     },
     {
       "symbol": "COOK",
       "sector": "Consumer Cyclical",
-      "price": 36.56,
-      "sma20": 49.78,
-      "sma50": 52.09,
-      "sma100": 52.53,
-      "sma200": 51.51,
-      "change1M": -34.9,
-      "change6M": -53.9,
-      "change1Y": 3449.5,
+      "price": 37.73,
+      "sma20": 48.83,
+      "sma50": 51.93,
+      "sma100": 52.22,
+      "sma200": 51.7,
+      "change1M": -35.3,
+      "change6M": -52.4,
+      "change1Y": 3563.1,
       "high52W": 86.59,
       "low52W": 0.48,
-      "distFromHigh": 57.8,
-      "distFromLow": 7469.4,
+      "distFromHigh": 56.4,
+      "distFromLow": 7711.6,
       "longTerm": "bull_weak",
       "midTerm": "bear",
       "shortTerm": "bear",
       "pattern": "Trend Breakdown - Warning",
-      "volumeRatio": 0.32,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:48:36.305000"
+      "volumeRatio": 0.69,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:50:02.993000"
     },
     {
       "symbol": "NCT",
@@ -302,7 +302,7 @@
       "pattern": "Mid-Term Momentum - Bullish",
       "volumeRatio": 2.33,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:37.569000"
+      "updated": "2026-12-29T03:38:34.549000"
     },
     {
       "symbol": "TANH",
@@ -325,7 +325,7 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.0,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:32:50.719000"
+      "updated": "2026-12-29T03:32:21.584000"
     },
     {
       "symbol": "FVNNU",
@@ -348,7 +348,7 @@
       "pattern": "Mean Reversion Setup - Bottoming",
       "volumeRatio": 0.0,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:07.184000"
+      "updated": "2026-12-29T03:38:00.145000"
     },
     {
       "symbol": "AKTX",
@@ -371,7 +371,7 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.21,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:33:47.076000"
+      "updated": "2026-12-29T03:34:23.888000"
     },
     {
       "symbol": "ZJYL",
@@ -417,7 +417,7 @@
       "pattern": "Trend Breakdown - Warning",
       "volumeRatio": 0.17,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:34:48.282000"
+      "updated": "2026-12-29T03:35:41.920000"
     },
     {
       "symbol": "CUE",
@@ -440,7 +440,7 @@
       "pattern": "Trend Breakdown - Warning",
       "volumeRatio": 0.26,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:35:15.895000"
+      "updated": "2026-12-29T03:35:22.593000"
     },
     {
       "symbol": "GIBO",
@@ -463,7 +463,7 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.42,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:36:29.619000"
+      "updated": "2026-12-29T03:37:27.019000"
     },
     {
       "symbol": "AIIO",
@@ -486,32 +486,32 @@
       "pattern": "Long-Term Uptrend",
       "volumeRatio": 0.43,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:33:46.204000"
+      "updated": "2026-12-29T03:34:17.770000"
     }
   ],
   "worst_performers_1y": [
     {
       "symbol": "VRC",
       "sector": "Other",
-      "price": 6.4,
-      "sma20": 6.63,
-      "sma50": 8.02,
-      "sma100": 12.06,
-      "sma200": 10917.23,
-      "change1M": 6.5,
+      "price": 6.62,
+      "sma20": 6.64,
+      "sma50": 7.94,
+      "sma100": 11.94,
+      "sma200": 10838.76,
+      "change1M": 10.5,
       "change6M": -100.0,
       "change1Y": -99.9,
       "high52W": 41500.0,
       "low52W": 5.22,
       "distFromHigh": 100.0,
-      "distFromLow": 22.6,
-      "longTerm": "strong_bear",
-      "midTerm": "strong_bear",
-      "shortTerm": "bull",
-      "pattern": "Strong Long-Term Downtrend",
-      "volumeRatio": 2.45,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:49:19.466000"
+      "distFromLow": 26.8,
+      "longTerm": "bear",
+      "midTerm": "bear",
+      "shortTerm": "bull_weak",
+      "pattern": "Long-Term Downtrend",
+      "volumeRatio": 1.0,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:50:47.108000"
     },
     {
       "symbol": "BKNG",
@@ -534,7 +534,30 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.32,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:33:26.548000"
+      "updated": "2026-12-29T03:34:28.325000"
+    },
+    {
+      "symbol": "SMX",
+      "sector": "Industrials",
+      "price": 7.7,
+      "sma20": 3.3,
+      "sma50": 3.61,
+      "sma100": 8.06,
+      "sma200": 9.49,
+      "change1M": 274.0,
+      "change6M": -46.9,
+      "change1Y": -94.8,
+      "high52W": 154.0,
+      "low52W": 1.02,
+      "distFromHigh": 95.0,
+      "distFromLow": 655.4,
+      "longTerm": "bear",
+      "midTerm": "bear",
+      "shortTerm": "bull_weak",
+      "pattern": "Long-Term Downtrend",
+      "volumeRatio": 0.1,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T03:36:59.296000"
     },
     {
       "symbol": "RNA",
@@ -557,7 +580,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.45,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:35:22.015000"
+      "updated": "2026-12-29T03:36:19.702000"
     },
     {
       "symbol": "SMCZ",
@@ -580,7 +603,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.98,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:32.761000"
+      "updated": "2026-12-29T03:38:36.517000"
     },
     {
       "symbol": "KLAC",
@@ -603,7 +626,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.31,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:32:49.445000"
+      "updated": "2026-12-29T03:33:51.079000"
     },
     {
       "symbol": "RDTL",
@@ -626,30 +649,30 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.96,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:37.904000"
+      "updated": "2026-12-29T03:38:31.232000"
     },
     {
       "symbol": "CTVA",
       "sector": "Basic Materials",
-      "price": 7.73,
-      "sma20": 7.9,
-      "sma50": 9.74,
-      "sma100": 36.62,
-      "sma200": 59.11,
-      "change1M": -4.7,
-      "change6M": -90.5,
+      "price": 7.75,
+      "sma20": 7.88,
+      "sma50": 9.64,
+      "sma100": 35.91,
+      "sma200": 58.75,
+      "change1M": -5.2,
+      "change6M": -90.6,
       "change1Y": -88.5,
       "high52W": 90.97,
       "low52W": 7.5,
       "distFromHigh": 91.5,
-      "distFromLow": 3.1,
+      "distFromLow": 3.3,
       "longTerm": "bear",
       "midTerm": "bear",
       "shortTerm": "bear_weak",
       "pattern": "Long-Term Downtrend (Near 52W Low)",
-      "volumeRatio": 0.3,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:47:52.636000"
+      "volumeRatio": 0.41,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:49:28.711000"
     },
     {
       "symbol": "MULL",
@@ -672,7 +695,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.41,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:18.102000"
+      "updated": "2026-12-29T03:38:14.751000"
     },
     {
       "symbol": "INTW",
@@ -718,7 +741,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.74,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:38.482000"
+      "updated": "2026-12-29T03:38:31.324000"
     },
     {
       "symbol": "NVDL",
@@ -741,7 +764,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.51,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:36:21.505000"
+      "updated": "2026-12-29T03:37:16.611000"
     },
     {
       "symbol": "MUU",
@@ -764,7 +787,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.38,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:13.440000"
+      "updated": "2026-12-29T03:38:06.153000"
     },
     {
       "symbol": "NEGG",
@@ -787,30 +810,30 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.97,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:32:54.583000"
+      "updated": "2026-12-29T03:33:20.907000"
     },
     {
       "symbol": "PIPR",
       "sector": "Financial Services",
-      "price": 54.98,
-      "sma20": 58.08,
-      "sma50": 62.32,
-      "sma100": 67.33,
-      "sma200": 79.49,
-      "change1M": -11.3,
-      "change6M": -27.8,
-      "change1Y": -84.3,
+      "price": 54.59,
+      "sma20": 57.66,
+      "sma50": 62.12,
+      "sma100": 67.11,
+      "sma200": 78.37,
+      "change1M": -12.9,
+      "change6M": -24.9,
+      "change1Y": -84.4,
       "high52W": 380.26,
       "low52W": 53.64,
-      "distFromHigh": 85.5,
-      "distFromLow": 2.5,
+      "distFromHigh": 85.6,
+      "distFromLow": 1.8,
       "longTerm": "bear",
       "midTerm": "bear",
       "shortTerm": "bear",
       "pattern": "Long-Term Downtrend (Near 52W Low)",
-      "volumeRatio": 0.27,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:44:42.757000"
+      "volumeRatio": 0.69,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:46:08.363000"
     },
     {
       "symbol": "RKLX",
@@ -833,30 +856,30 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.73,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:36.226000"
+      "updated": "2026-12-29T03:38:30.055000"
     },
     {
       "symbol": "CVNA",
       "sector": "Consumer Cyclical",
-      "price": 80.65,
-      "sma20": 76.18,
-      "sma50": 70.58,
-      "sma100": 69.47,
-      "sma200": 122.7,
-      "change1M": 22.3,
-      "change6M": 29.4,
-      "change1Y": -81.4,
+      "price": 79.92,
+      "sma20": 76.67,
+      "sma50": 70.97,
+      "sma100": 69.57,
+      "sma200": 121.55,
+      "change1M": 17.8,
+      "change6M": 25.4,
+      "change1Y": -81.7,
       "high52W": 486.89,
       "low52W": 55.92,
-      "distFromHigh": 83.4,
-      "distFromLow": 44.2,
+      "distFromHigh": 83.6,
+      "distFromLow": 42.9,
       "longTerm": "bear",
       "midTerm": "bull_weak",
       "shortTerm": "bull_weak",
       "pattern": "Long-Term Downtrend",
-      "volumeRatio": 0.31,
-      "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T04:47:43.469000"
+      "volumeRatio": 0.58,
+      "dataEndDate": "2026-12-28",
+      "updated": "2026-12-29T04:49:24.493000"
     },
     {
       "symbol": "VRTL",
@@ -879,7 +902,7 @@
       "pattern": "Strong Long-Term Downtrend",
       "volumeRatio": 1.98,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:37.862000"
+      "updated": "2026-12-29T03:38:32.886000"
     },
     {
       "symbol": "HOOG",
@@ -902,7 +925,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 1.26,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:30.038000"
+      "updated": "2026-12-29T03:38:33.745000"
     },
     {
       "symbol": "RVNL",
@@ -925,30 +948,7 @@
       "pattern": "Long-Term Downtrend",
       "volumeRatio": 0.14,
       "dataEndDate": "2026-12-24",
-      "updated": "2026-12-26T03:37:43.148000"
-    },
-    {
-      "symbol": "AFJK",
-      "sector": "Other",
-      "price": 11.05,
-      "sma20": 11.41,
-      "sma50": 11.87,
-      "sma100": 12.02,
-      "sma200": 22.24,
-      "change1M": -6.2,
-      "change6M": -64.2,
-      "change1Y": -78.8,
-      "high52W": 130.37,
-      "low52W": 0.0,
-      "distFromHigh": 91.5,
-      "distFromLow": 0.0,
-      "longTerm": "bear",
-      "midTerm": "bear",
-      "shortTerm": "bear_weak",
-      "pattern": "Long-Term Downtrend (Near 52W Low)",
-      "volumeRatio": 0.88,
-      "dataEndDate": "2026-12-23",
-      "updated": "2026-12-26T03:36:45.586000"
+      "updated": "2026-12-29T03:38:40.746000"
     }
   ]
 }
