@@ -1,9 +1,9 @@
 [
   {
     "ticker": "OUT",
-    "generated_at": "2026-12-26",
-    "price": 34.63,
-    "market_cap": 6100673024,
+    "generated_at": "2026-12-29",
+    "price": 34.24,
+    "market_cap": 6031967744,
     "sector": "Real Estate",
     "industry": "REIT - Specialty",
     "pipeline_verdict": null,
@@ -13,8 +13,25 @@
     "roe_pct": 20.7,
     "de_ratio": 3.5,
     "fcf_latest": 218800000.0,
-    "entry_framework": "\ud83d\udfe2 Entry: $34.0 \u2014 Just below the 52-week high, aligning with support from recent price action.  \n\ud83d\udfe1 Add-on: $33.0 \u2014 A pullback to this level would offer a better risk-reward setup.  \n\ud83d\udd34 Stop Loss: $32.0 \u2014 5.9% below entry, reflecting a reasonable margin of safety.  \n\ud83d\udd35 Target: $41.0 \u2014 20% upside from entry, extrapolated from current momentum.  \n\nBuyDeepDip Phase 1 failed due to the high D/E ratio (3.5",
-    "investment_thesis": "Core Thesis: OUT benefits from stable cash flows and a decent ROE (20.7%), but its high leverage and flat revenue growth weigh on its appeal.  \n\nPeer Comparison: Compared to peers like Digital Realty Trust (DLR) or Prologis (PLD), OUT lacks the scale and moat of these industry leaders. While it has better capital efficiency than some peers, its valuation (P/FCF of 27.27) seems stretched relative t"
+    "entry_framework": "- \ud83d\udfe2 Entry: $33.5 \u2014 Justifies entry due to support levels and ATR analysis.\n- \ud83d\udfe1 Add-on: $32.5 \u2014 Additional buying on pullback to this level.\n- \ud83d\udd34 Stop Loss: $31.5 \u2014 6.0% below entry, protecting capital.\n- \ud83d\udd35 Target: $40.0 \u2014 Based on a 20% extrapolation from the entry.\n\nBuyDeepDip phase1 failed due to D/E ratio exceeding 0.6. Re-qualification would require D/E reduction below 0.6.\n\n---\n\nPosition Sizin",
+    "investment_thesis": "Bull Case: OUT benefits from strong FCF growth and a stable business model, positioning it for long-term gains.\n\nBear Case: High leverage and refinancing risks could strain financial health, especially in a rising rate environment.\n\nVerdict: BUY \u2014 Scale-In on Pullback (entry $33.5). The analysis supports ownership, but the high leverage necessitates caution.\n\n---"
+  },
+  {
+    "ticker": "RCI",
+    "generated_at": "2026-12-29",
+    "price": 38.66,
+    "market_cap": 20885108736,
+    "sector": "Communication Services",
+    "industry": "Telecom Services",
+    "pipeline_verdict": null,
+    "pipeline_score": null,
+    "bdd_verdict": null,
+    "moat_intact": null,
+    "roe_pct": null,
+    "de_ratio": null,
+    "fcf_latest": null,
+    "entry_framework": "\ud83d\udfe2 Entry: $38.0 \u2014 near current price, supported by range.\n\ud83d\udfe1 Add-on: $36.4 \u2014 lower support level.\n\ud83d\udd34 Stop Loss: $35.5 \u2014 6.6% below entry.\n\ud83d\udd35 Target: $45.5 \u2014 20% upside from entry.\n\nBuyDeepDip phase1 failed due to insufficient FCF. Re-qualification requires positive FCF trends.",
+    "investment_thesis": "RCI has a strong market position but faces execution risks. Peers like BCE and TELUS offer similar services. RCI's moat is solid, but valuation is uncertain. Bull Case: Potential from wireless growth. Bear Case: Competition and debt concerns. \n\n\ud83d\udfe2 Bull Case: Strong market position with growth potential.\n\ud83d\udd34 Bear Case: Intense competition and debt concerns.\n\u2605 Verdict: WATCH - Mixed signals warrant cau"
   },
   {
     "ticker": "MOS",
@@ -219,23 +236,6 @@
     "fcf_latest": 1074000000.0,
     "entry_framework": "\ud83d\udfe2 Entry: $648.5 \u2014 near the 52-week low support level.  \n\ud83d\udfe1 Add-on: $622.0 \u2014 lower support level for averaging down.  \n\ud83d\udd34 Stop Loss: $604.5 \u2014 6.8% risk from entry.  \n\ud83d\udd35 Target: $778.0 \u2014 20% upside from entry, extrapolated target.  \n\nPosition sizing: Starter (1-2% of portfolio). Timeframe: 18 months.  \n\nBuyDeepDip phase1 passed; moat intact, no technical dip detected.",
     "investment_thesis": "Core thesis: TDY\u2019s strong fundamentals, stable cash flows, and moat justify a BUY. While peers like L3Harris and Rockwell Collins face similar risks, TDY\u2019s higher margins and better capital efficiency set it apart.  \n\n\ud83d\udfe2 Bull Case: Strong moat, stable cash flows, and consistent revenue growth.  \n\ud83d\udd34 Bear Case: Economic cyclicality and customer concentration risks.  \n\u2605 Verdict: BUY \u2014 Scale-In at Curre"
-  },
-  {
-    "ticker": "RCI",
-    "generated_at": "2026-12-19",
-    "price": 37.27,
-    "market_cap": 20134197248,
-    "sector": "Communication Services",
-    "industry": "Telecom Services",
-    "pipeline_verdict": null,
-    "pipeline_score": null,
-    "bdd_verdict": null,
-    "moat_intact": null,
-    "roe_pct": null,
-    "de_ratio": null,
-    "fcf_latest": null,
-    "entry_framework": "- Entry: $36.5 \u2014 price above, wait for pullback.\n- Add-on: $35.18 \u2014 support level.\n- Stop Loss: $34.5 \u2014 5.5% below entry.\n- Target: $44.0 \u2014 20% extrapolation.\n\nBuyDeepDip failed due to insufficient FCF positivity. Re-qualification requires three years of positive FCF.",
-    "investment_thesis": "Core thesis: RCI offers stable telecom services, but lacks fundamentals. Peers BCE and TELU have better scale and efficiency. Bull Case: Stable cash flows. Bear Case: High debt and competition. Verdict: PASS."
   },
   {
     "ticker": "SPGI",
