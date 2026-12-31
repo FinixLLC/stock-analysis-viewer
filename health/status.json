@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:17:34.409242",
+  "generated_at": "2026-12-30T17:17:24.813378",
   "overall": "critical",
   "checks": [
     {
@@ -16,20 +16,20 @@
     },
     {
       "name": "Price data freshness (Lenovo Mongo)",
-      "status": "critical",
-      "detail": "Expected at least 2026-12-29. NASDAQ_Yahoo: 2026-12-28; NYSE_Yahoo: 2026-12-30",
+      "status": "ok",
+      "detail": "NASDAQ_Yahoo: 2026-12-29; NYSE_Yahoo: 2026-12-30",
       "last_success": null
     },
     {
       "name": "Exchange coverage (share of tickers current)",
-      "status": "critical",
-      "detail": "Through 2026-12-29. NASDAQ_Yahoo: 578/4880 active current (12%), 578/5953 of all; NYSE_Yahoo: 2398/2419 active current (99%), 2398/2734 of all; AMEX_Yahoo: 279/281 active current (99%), 279/317 of all",
+      "status": "ok",
+      "detail": "Through 2026-12-29. NASDAQ_Yahoo: 3993/4880 active current (82%), 3993/5953 of all; NYSE_Yahoo: 2398/2419 active current (99%), 2398/2734 of all; AMEX_Yahoo: 279/281 active current (99%), 279/317 of all",
       "last_success": null
     },
     {
       "name": "Bar integrity (last 2 weeks: NaN prices, duplicates, missing days)",
-      "status": "critical",
-      "detail": "NASDAQ_Yahoo: worst NaN day 2026-12-18 0.0%, 0 symbols with duplicate bars, thin days 2026-12-29 (578/4723); NYSE_Yahoo: worst NaN day 2026-12-16 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-12-16 0.0%, 0 symbols with duplicate bars",
+      "status": "ok",
+      "detail": "NASDAQ_Yahoo: worst NaN day 2026-12-18 0.0%, 0 symbols with duplicate bars; NYSE_Yahoo: worst NaN day 2026-12-16 0.0%, 0 symbols with duplicate bars; AMEX_Yahoo: worst NaN day 2026-12-16 0.0%, 0 symbols with duplicate bars",
       "last_success": null
     },
     {
