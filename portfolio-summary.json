@@ -1,35 +1,26 @@
 {
-  "generated_at": "2026-12-31T21:00:06.532258",
+  "generated_at": "2027-01-01T21:00:06.068555",
   "total_positions": 102,
-  "avg_1m_return": -0.68,
+  "avg_1m_return": -2.15,
   "sell_signal_count": 0,
   "top_gainer": {
     "symbol": "SMX",
-    "return_1m": 228.94
+    "return_1m": 154.72
   },
   "top_gainers": [
     {
       "symbol": "SMX",
-      "price": 11.479999542236328,
-      "return_1m": 228.94,
-      "return_3m": 194.36,
-      "return_6m": -32.29,
-      "return_1y": -44.41,
-      "signal_count": 0
-    },
-    {
-      "symbol": "YDDL",
-      "price": 1.409999966621399,
-      "return_1m": 60.23,
-      "return_3m": 0.0,
-      "return_6m": -32.21,
-      "return_1y": -74.32,
+      "price": 11.869999885559082,
+      "return_1m": 154.72,
+      "return_3m": 204.36,
+      "return_6m": -29.99,
+      "return_1y": -42.52,
       "signal_count": 0
     },
     {
       "symbol": "KODK",
       "price": 10.399999618530273,
-      "return_1m": 26.98,
+      "return_1m": 25.91,
       "return_3m": 3.69,
       "return_6m": 25.15,
       "return_1y": 23.22,
@@ -37,137 +28,146 @@
     },
     {
       "symbol": "APP",
-      "price": 495.1400146484375,
-      "return_1m": 17.23,
-      "return_3m": 75.6,
-      "return_6m": -8.95,
-      "return_1y": -19.92,
+      "price": 493.239990234375,
+      "return_1m": 23.05,
+      "return_3m": 74.93,
+      "return_6m": -9.3,
+      "return_1y": -20.23,
       "signal_count": 0
     },
     {
-      "symbol": "PLTR",
-      "price": 212.9199981689453,
-      "return_1m": 15.82,
-      "return_3m": 12.42,
-      "return_6m": 60.65,
-      "return_1y": 26.84,
+      "symbol": "YDDL",
+      "price": 1.0399999618530273,
+      "return_1m": 19.82,
+      "return_3m": -26.24,
+      "return_6m": -50.0,
+      "return_1y": -81.06,
       "signal_count": 0
     },
     {
       "symbol": "PD",
       "price": 17.100000381469727,
-      "return_1m": 14.38,
+      "return_1m": 16.41,
       "return_3m": 9.69,
       "return_6m": 71.86,
       "return_1y": 38.01,
       "signal_count": 0
     },
     {
-      "symbol": "MOH",
-      "price": 230.5500030517578,
-      "return_1m": 11.4,
-      "return_3m": 18.81,
-      "return_6m": 1.25,
-      "return_1y": 29.19,
+      "symbol": "PLTR",
+      "price": 210.5399932861328,
+      "return_1m": 15.83,
+      "return_3m": 11.16,
+      "return_6m": 58.85,
+      "return_1y": 25.43,
+      "signal_count": 0
+    },
+    {
+      "symbol": "META",
+      "price": 703.1300048828125,
+      "return_1m": 12.05,
+      "return_3m": -5.23,
+      "return_6m": 17.13,
+      "return_1y": 8.11,
       "signal_count": 0
     },
     {
       "symbol": "GM",
       "price": 90.30999755859375,
-      "return_1m": 10.57,
+      "return_1m": 10.95,
       "return_3m": 12.56,
       "return_6m": 16.01,
       "return_1y": 11.52,
       "signal_count": 0
     },
     {
-      "symbol": "META",
-      "price": 705.1900024414062,
-      "return_1m": 9.11,
-      "return_3m": -4.95,
-      "return_6m": 17.47,
-      "return_1y": 8.42,
+      "symbol": "MOH",
+      "price": 230.5500030517578,
+      "return_1m": 9.74,
+      "return_3m": 18.81,
+      "return_6m": 1.25,
+      "return_1y": 29.19,
       "signal_count": 0
     },
     {
-      "symbol": "VZ",
-      "price": 51.15999984741211,
-      "return_1m": 6.98,
-      "return_3m": 13.31,
-      "return_6m": 21.61,
-      "return_1y": 28.45,
+      "symbol": "MDB",
+      "price": 281.7200012207031,
+      "return_1m": 8.35,
+      "return_3m": -21.58,
+      "return_6m": -21.29,
+      "return_1y": -29.51,
       "signal_count": 0
     }
   ],
   "top_losers": [
     {
       "symbol": "APLD",
-      "price": 10.9399995803833,
-      "return_1m": -30.27,
-      "return_3m": -55.71,
-      "signal_count": 0
-    },
-    {
-      "symbol": "MAIA",
-      "price": 0.9700000286102295,
-      "return_1m": -25.38,
-      "return_3m": -17.8,
-      "signal_count": 0
-    },
-    {
-      "symbol": "WGS",
-      "price": 49.310001373291016,
-      "return_1m": -21.61,
-      "return_3m": -35.35,
-      "signal_count": 0
-    },
-    {
-      "symbol": "SLVR",
-      "price": 32.619998931884766,
-      "return_1m": -21.59,
-      "return_3m": -40.06,
+      "price": 10.710000038146973,
+      "return_1m": -33.77,
+      "return_3m": -56.64,
       "signal_count": 0
     },
     {
       "symbol": "ACHR",
       "price": 2.759999990463257,
-      "return_1m": -21.37,
+      "return_1m": -22.25,
       "return_3m": -41.53,
+      "signal_count": 0
+    },
+    {
+      "symbol": "MAIA",
+      "price": 0.9700000286102295,
+      "return_1m": -21.77,
+      "return_3m": -17.8,
+      "signal_count": 0
+    },
+    {
+      "symbol": "WGS",
+      "price": 49.209999084472656,
+      "return_1m": -21.41,
+      "return_3m": -35.48,
+      "signal_count": 0
+    },
+    {
+      "symbol": "SLVR",
+      "price": 33.70000076293945,
+      "return_1m": -20.93,
+      "return_3m": -38.07,
+      "signal_count": 0
+    },
+    {
+      "symbol": "SNDK",
+      "price": 83.7699966430664,
+      "return_1m": -17.16,
+      "return_3m": -95.08,
       "signal_count": 0
     },
     {
       "symbol": "CRM",
       "price": 152.52999877929688,
-      "return_1m": -20.71,
+      "return_1m": -16.6,
       "return_3m": -33.62,
       "signal_count": 0
     },
     {
       "symbol": "KYMR",
-      "price": 151.94000244140625,
-      "return_1m": -14.75,
-      "return_3m": 38.32,
-      "signal_count": 0
-    },
-    {
-      "symbol": "INDB",
-      "price": 68.08999633789062,
-      "return_1m": -14.01,
-      "return_3m": -14.58,
-      "signal_count": 0
-    },
-    {
-      "symbol": "DDS",
-      "price": 466.3999938964844,
-      "return_1m": -12.49,
-      "return_3m": -32.93,
+      "price": 151.63999938964844,
+      "return_1m": -15.15,
+      "return_3m": 38.04,
       "signal_count": 0
     },
     {
       "symbol": "BMY",
       "price": 55.29999923706055,
-      "return_1m": -12.33,
+      "return_1m": -12.4,
       "return_3m": -5.97,
+      "signal_count": 0
+    },
+    {
+      "symbol": "INDB",
+      "price": 68.02999877929688,
+      "return_1m": -12.34,
+      "return_3m": -14.65,
       "signal_count": 0
     }
   ],
